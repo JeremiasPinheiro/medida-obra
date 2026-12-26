@@ -15,3 +15,13 @@ input:focus,select:focus,a:focus{outline:3px solid #86efac;outline-offset:2px}.a
 .tabela-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px}th,td{border:1px solid var(--borda);padding:10px;text-align:left}th{background:var(--cinza)}
 footer{background:var(--verde);color:#fff;margin-top:40px}.rodape{max-width:1080px;margin:auto;padding:26px 20px;display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}footer a{color:#fff}
 .meta{color:var(--muted);font-size:14px}@media(max-width:760px){.calc{grid-template-columns:minmax(0,1fr)}.topo{padding:16px}main{padding:22px 16px 40px}input,select{font-size:16px}}
+nav{align-items:center}.grupo{position:relative}.grupo-botao{background:transparent;color:#fff;border:0;font:inherit;padding:10px 12px;border-radius:8px;min-height:44px;cursor:pointer;display:inline-flex;align-items:center}
+.grupo-botao:hover,.grupo-botao:focus,.categoria-ativa .grupo-botao{background:#fff;color:var(--verde);font-weight:700}
+.painel-menu{position:absolute;top:calc(100% + 6px);left:0;min-width:280px;background:#fff;color:var(--texto);border:1px solid var(--borda);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.22);padding:8px;z-index:50}
+.painel-menu a,.painel-menu .em-breve{display:flex;justify-content:space-between;gap:12px;color:var(--texto);text-decoration:none;padding:10px 12px;border-radius:8px;min-height:44px;align-items:center}
+.painel-menu a:hover,.painel-menu a.ativo{background:var(--verde-claro);color:var(--verde);font-weight:700}
+.painel-menu .em-breve{color:var(--muted)}.painel-menu em{font-size:12px;font-style:normal;background:var(--cinza);border:1px solid var(--borda);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.selo{display:inline-block;font-size:12px;font-weight:700;color:var(--verde);background:var(--verde-claro);border-radius:999px;padding:3px 10px;margin:0 0 8px}
+.selo-breve{color:var(--muted);background:var(--cinza)}.destaque-card{border-color:#86efac;box-shadow:0 4px 16px rgba(20,83,45,.10)}
+.cartao h3{margin:4px 0 8px}.em-breve-texto{color:var(--muted);font-size:14px;font-weight:700}
+@media(max-width:900px){.painel-menu{position:static;min-width:0;box-shadow:none;margin:6px 0}.grupo{flex:1 1 46%}.grupo-botao{width:100%;justify-content:space-between}}
