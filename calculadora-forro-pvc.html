@@ -54,7 +54,7 @@
 <div class="ajuda">Distância entre as linhas de perfil que sustentam as lâminas. Valores usuais ficam entre 50 e 60 centímetros; siga o fabricante.</div>
 <label for="fp-barra">Comprimento da barra de perfil (m)</label>
 <input id="fp-barra" type="number" inputmode="decimal" min="0" max="12" step="0.5" value="6">
-<div class="ajuda">Comprimento da barra de cantoneira e de perfil de sustentação vendida na loja, em geral 6 metros.</div>
+<div class="ajuda">Comprimento da barra de cantoneira e de perfil de sustentação vendida na loja, em geral 6 metros. Barra se compra inteira: mudança pequena pode manter o número de barras, mas o total comprado muda no resultado.</div>
 <label for="fp-perda">Margem de perda (%)</label>
 <input id="fp-perda" type="number" inputmode="decimal" min="0" max="50" step="1" value="10">
 <div class="ajuda">Corte, quebra, recorte de luminária e ajuste de esquadro. Cômodo recortado ou com muitas luminárias pede margem maior.</div>
@@ -66,8 +66,9 @@
 <div class="linha"><span>Área do cômodo</span><strong id="fp-r-area">12,00 m²</strong></div>
 <div class="linha"><span>Faixas de lâmina</span><strong id="fp-r-faixas">15 faixas de 4,00 m</strong></div>
 <div class="linha"><span>Metros lineares de lâmina</span><strong id="fp-r-linear">60,00 m</strong></div>
-<div class="linha"><span>Cantoneira (perímetro)</span><strong id="fp-r-cantoneira">14,00 m · 3 barras</strong></div>
-<div class="linha"><span>Perfis de sustentação</span><strong id="fp-r-perfis">8 linhas · 24,00 m · 5 barras</strong></div>
+<div class="linha"><span>Barra de perfil aplicada</span><strong id="fp-r-barra">6,00 m</strong></div>
+<div class="linha"><span>Cantoneira (perímetro)</span><strong id="fp-r-cantoneira">14,00 m · 3 barras · 18,00 m comprados</strong></div>
+<div class="linha"><span>Perfis de sustentação</span><strong id="fp-r-perfis">8 linhas · 24,00 m · 5 barras · 30,00 m comprados</strong></div>
 <div class="linha"><span>Área comprada em lâminas</span><strong id="fp-r-comprada">13,20 m²</strong></div>
 <div class="linha"><span>Sobra de lâmina</span><strong id="fp-r-sobra">6,00 m</strong></div>
 <p class="nota" id="fp-nota">Compre lâminas do mesmo lote e confira a largura útil na embalagem. A sobra cobre corte e recorte de luminária; guarde uma lâmina inteira para manutenção futura.</p>
@@ -79,7 +80,7 @@
 <p><strong>Largura da lâmina</strong> entra pelo modelo, que sugere 20, 25 ou 30 centímetros, e pelo campo editável ao lado. O que vale é a largura útil, já descontado o encaixe: lâmina anunciada como 20 centímetros cobre 20 centímetros de forro por faixa depois de encaixada na vizinha. Lâmina mais larga cobre o cômodo com menos faixas e menos emendas laterais, mas qualquer ondulação aparece mais; lâmina de 20 centímetros é o padrão de mercado e a mais fácil de repor depois.</p>
 <p><strong>Comprimento da lâmina comprada</strong> é o comprimento da peça na loja. Ele não muda os metros lineares necessários, muda quantas peças você carrega: faixa de 4 metros com lâmina de 6 metros gera sobra de 2 metros que, com perfil de emenda, completa outra faixa. Por isso a conta divide os metros lineares totais pelo comprimento da peça, em vez de exigir uma peça inteira por faixa. Se a sua instalação não aceita emenda visível no meio do cômodo, compre peça maior que o vão ou aceite que a conta real será maior que esta estimativa.</p>
 <p><strong>Espaçamento da estrutura</strong> define quantas linhas de perfil sustentam o forro. As linhas correm na direção contrária às lâminas, espaçadas em geral a cada 50 ou 60 centímetros, e a calculadora soma a linha de partida: vão de 4 metros a cada 60 centímetros pede 8 linhas. Espaçamento maior economiza perfil, mas deixa a lâmina vencer vão maior e ondular com o calor; siga o espaçamento do fabricante da lâmina escolhida, não o da loja vizinha.</p>
-<p><strong>Comprimento da barra de perfil</strong> converte metros de cantoneira e de sustentação em barras compradas, com a mesma margem de perda das lâminas. <strong>Margem de perda</strong> cobre corte de esquadro, quebra de ponta, recorte de luminária e a última faixa, que quase sempre é cortada no comprimento. Dez por cento é o ponto de partida para cômodo retangular; banheiro pequeno, com caixa de inspeção e luminária, perde proporcionalmente mais.</p>
+<p><strong>Comprimento da barra de perfil</strong> converte metros de cantoneira e de sustentação em barras compradas, com a mesma margem de perda das lâminas. Como barra só se compra inteira, encurtar um pouco a barra pode manter o mesmo número de barras; por isso o resultado mostra a barra aplicada e os metros comprados de cantoneira e de perfil, que mudam a cada ajuste do campo. <strong>Margem de perda</strong> cobre corte de esquadro, quebra de ponta, recorte de luminária e a última faixa, que quase sempre é cortada no comprimento. Dez por cento é o ponto de partida para cômodo retangular; banheiro pequeno, com caixa de inspeção e luminária, perde proporcionalmente mais.</p>
 <h2>A fórmula, sem mistério</h2>
 <p>A área do cômodo é comprimento vezes largura. As faixas são a medida contrária ao sentido dividida pela largura útil da lâmina, arredondada para cima, porque faixa pela metade também se compra inteira e se corta. Os metros lineares são faixas vezes o comprimento da faixa. As lâminas para comprar são os metros lineares com a margem de perda, divididos pelo comprimento da peça, arredondados para cima. A cantoneira é o perímetro, duas vezes comprimento mais largura, convertido em barras com a margem. As linhas de sustentação são o comprimento da faixa dividido pelo espaçamento, arredondado para cima, mais uma linha de partida; multiplicadas pela medida contrária, dão os metros de perfil, também convertidos em barras com a margem. A área comprada é lâminas vezes largura útil vezes comprimento da peça, e a sobra é o que sobra de metro linear depois de cobrir as faixas.</p>
 <h2>Exemplo resolvido: quarto de 4 por 3 metros</h2>
@@ -125,7 +126,7 @@
 (function(){
 function fmt(v,d){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function num(id){var e=document.getElementById(id);return {el:e,v:parseFloat(String(e.value).replace(',','.'))};}
-var IDS=['fp-r-laminas','fp-r-area','fp-r-faixas','fp-r-linear','fp-r-cantoneira','fp-r-perfis','fp-r-comprada','fp-r-sobra'];
+var IDS=['fp-r-laminas','fp-r-area','fp-r-faixas','fp-r-linear','fp-r-barra','fp-r-cantoneira','fp-r-perfis','fp-r-comprada','fp-r-sobra'];
 function limpar(msg){IDS.forEach(function(id){document.getElementById(id).textContent='—';});document.getElementById('fp-erro').textContent=msg;document.getElementById('fp-nota').textContent='Corrija o campo indicado para ver o material do forro.';}
 function calcular(){
  var compC=num('fp-comprimento'),largC=num('fp-largura'),lamC=num('fp-largura-lamina'),pecaC=num('fp-comprimento-lamina'),espC=num('fp-espacamento'),barraC=num('fp-barra'),perdaC=num('fp-perda');
@@ -158,8 +159,9 @@ function calcular(){
  document.getElementById('fp-r-area').textContent=fmt(area,2)+' m²';
  document.getElementById('fp-r-faixas').textContent=fmt(faixas,0)+' faixas de '+fmt(faixa,2)+' m';
  document.getElementById('fp-r-linear').textContent=fmt(linear,2)+' m';
- document.getElementById('fp-r-cantoneira').textContent=fmt(perimetro,2)+' m · '+fmt(cantoneiras,0)+(cantoneiras>1?' barras':' barra');
- document.getElementById('fp-r-perfis').textContent=fmt(linhas,0)+' linhas · '+fmt(metrosPerfil,2)+' m · '+fmt(barrasPerfil,0)+(barrasPerfil>1?' barras':' barra');
+ document.getElementById('fp-r-barra').textContent=fmt(barra,2)+' m';
+ document.getElementById('fp-r-cantoneira').textContent=fmt(perimetro,2)+' m · '+fmt(cantoneiras,0)+(cantoneiras>1?' barras':' barra')+' · '+fmt(cantoneiras*barra,2)+' m comprados';
+ document.getElementById('fp-r-perfis').textContent=fmt(linhas,0)+' linhas · '+fmt(metrosPerfil,2)+' m · '+fmt(barrasPerfil,0)+(barrasPerfil>1?' barras':' barra')+' · '+fmt(barrasPerfil*barra,2)+' m comprados';
  document.getElementById('fp-r-comprada').textContent=fmt(comprada,2)+' m²';
  document.getElementById('fp-r-sobra').textContent=fmt(sobra,2)+' m';
  document.getElementById('fp-nota').textContent=peca<faixa?'A peça comprada é menor que a faixa: cada faixa terá emenda com perfil H. Compre lâminas do mesmo lote e confira a largura útil na embalagem.':'Compre lâminas do mesmo lote e confira a largura útil na embalagem. A sobra cobre corte e recorte de luminária; guarde uma lâmina inteira para manutenção futura.';
