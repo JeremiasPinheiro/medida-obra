@@ -1,7 +1,9 @@
-# Obra Certa
+# Medida Obra
 
 Site em construção, repositório privado. Calculadoras de construção, reforma e manutenção residencial.
 
-Ainda sem domínio, sem GitHub Pages, sem indexação e sem AdSense. `robots.txt` bloqueia tudo nesta fase e as páginas têm `noindex`.
+Domínio `medidaobra.com.br` registrado e pago, com expiração em 27/12/2027. DNS ainda não configurado: será apontado depois, quando o site estiver pronto para publicar. Sem GitHub Pages, sem indexação e sem AdSense nesta fase. `robots.txt` bloqueia tudo e as páginas têm `noindex`.
 
-Páginas iniciais: `index.html`, `calculadora-tijolos.html`, `calculadora-muro.html`, `sobre.html`, `contato.html`, `privacidade.html`, `termos.html`, `style.css`.
+E-mail planejado: `contatomedidaobra@gmail.com` (ainda precisa ser criado antes do lançamento).
+
+Páginas atuais: `index.html`, `calculadora-tijolos.html`, `calculadora-muro.html`, `calculadora-tinta.html`, `calculadora-piso.html`, `calculadora-argamassa.html`, `calculadora-rejunte.html`, `sobre.html`, `contato.html`, `privacidade.html`, `termos.html`, `style.css`, `robots.txt`.
