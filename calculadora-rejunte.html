@@ -162,6 +162,7 @@ function calcular(){
 }
 var DENSIDADE={cementicio:'1.6',acrilico:'1.5',epoxi:'1.55'};
 function iniciar(){
+ ['r-tipo'].forEach(function(id){var s=document.getElementById(id);s.addEventListener('input',function(){s.dispatchEvent(new Event('change'));});});
  ['r-area','r-peca-a','r-peca-b','r-junta','r-profundidade','r-densidade','r-perda','r-pacote'].forEach(function(id){var el=document.getElementById(id);el.addEventListener('input',calcular);el.addEventListener('change',calcular);});
  document.getElementById('r-tipo').addEventListener('change',function(){
   document.getElementById('r-densidade').value=DENSIDADE[this.value];

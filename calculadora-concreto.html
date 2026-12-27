@@ -158,6 +158,7 @@ function calcular(){
  document.getElementById('k-nota').textContent='Confirme traço, espessura e unidade de venda de areia e brita com o responsável pelo serviço e com o fornecedor antes de fechar o pedido.';
 }
 function iniciar(){
+ ['k-traco'].forEach(function(id){var s=document.getElementById(id);s.addEventListener('input',function(){s.dispatchEvent(new Event('change'));});});
  ['k-comprimento','k-largura','k-espessura','k-agua','k-perda'].forEach(function(id){var el=document.getElementById(id);el.addEventListener('input',calcular);el.addEventListener('change',calcular);});
  document.getElementById('k-traco').addEventListener('change',calcular);
  calcular();

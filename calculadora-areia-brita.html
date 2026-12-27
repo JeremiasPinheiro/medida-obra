@@ -168,6 +168,7 @@ function calcular(){
  document.getElementById('ab-nota').textContent='Confirme tamanho de lata, carrinho e caçamba e a forma de medir o metro cúbico com o depósito antes de fechar o pedido.';
 }
 function iniciar(){
+ ['ab-material', 'ab-uso'].forEach(function(id){var s=document.getElementById(id);s.addEventListener('input',function(){s.dispatchEvent(new Event('change'));});});
  ['ab-volume','ab-densidade','ab-lata','ab-carrinho','ab-saco','ab-perda'].forEach(function(id){var el=document.getElementById(id);el.addEventListener('input',calcular);el.addEventListener('change',calcular);});
  document.getElementById('ab-material').addEventListener('change',function(){
   document.getElementById('ab-densidade').value=MATERIAIS[this.value].densidade;calcular();

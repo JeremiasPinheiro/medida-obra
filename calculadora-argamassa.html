@@ -166,6 +166,7 @@ function sugerir(){
  calcular();
 }
 function iniciar(){
+ ['a-tipo', 'a-desempenadeira', 'a-colagem'].forEach(function(id){var s=document.getElementById(id);s.addEventListener('input',function(){s.dispatchEvent(new Event('change'));});});
  ['a-area','a-consumo','a-perda','a-saco'].forEach(function(id){var el=document.getElementById(id);el.addEventListener('input',calcular);el.addEventListener('change',calcular);});
  document.getElementById('a-colagem').addEventListener('change',calcular);
  document.getElementById('a-desempenadeira').addEventListener('change',sugerir);

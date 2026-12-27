@@ -178,6 +178,7 @@ function aplicarTraco(){
  calcular();
 }
 function iniciar(){
+ ['c-uso', 'c-traco'].forEach(function(id){var s=document.getElementById(id);s.addEventListener('input',function(){s.dispatchEvent(new Event('change'));});});
  ['c-volume','c-consumo','c-perda','c-saco'].forEach(function(id){var el=document.getElementById(id);el.addEventListener('input',calcular);el.addEventListener('change',calcular);});
  document.getElementById('c-traco').addEventListener('change',aplicarTraco);
  document.getElementById('c-uso').addEventListener('change',function(){
