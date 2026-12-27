@@ -57,7 +57,7 @@
 <div class="ajuda">Comprimento da placa na loja. Placa mais longa cobre pé-direito alto com menos junta horizontal, mas pesa e manobra pior.</div>
 <label for="dw-espacamento">Espaçamento dos montantes ou perfis (cm)</label>
 <input id="dw-espacamento" type="number" inputmode="decimal" min="0" max="200" step="5" value="60">
-<div class="ajuda">Distância entre montantes na parede ou perfis principais no forro. Valores usuais: 40 ou 60 centímetros, conforme o sistema e a carga.</div>
+<div class="ajuda">Distância entre montantes na parede ou perfis principais no forro. Valores usuais: 40 ou 60 centímetros, conforme o sistema e a carga. O resultado mostra o espaçamento aplicado na hora; as linhas de montante sobem em degraus inteiros, então uma mudança pequena pode manter o mesmo número de linhas.</div>
 <label for="dw-barra">Comprimento da barra de perfil (m)</label>
 <input id="dw-barra" type="number" inputmode="decimal" min="0" max="12" step="0.5" value="3">
 <div class="ajuda">Comprimento da barra de montante, guia ou cantoneira vendida na loja, em geral 3 metros.</div>
@@ -84,6 +84,7 @@
 <div class="linha"><span>Área da parede ou do forro</span><strong id="dw-r-area">10,80 m²</strong></div>
 <div class="linha"><span>Faces e área revestida</span><strong id="dw-r-faces">2 faces · 21,60 m²</strong></div>
 <div class="linha"><span>Placa aplicada</span><strong id="dw-r-placa">ST · 1,20 × 2,40 m · 2,88 m²</strong></div>
+<div class="linha"><span>Espaçamento aplicado</span><strong id="dw-r-espacamento">60 cm</strong></div>
 <div class="linha"><span>Montantes ou perfis principais</span><strong id="dw-r-montantes">8 linhas · 21,60 m · 8 barras · 24,00 m comprados</strong></div>
 <div class="linha"><span>Guias ou cantoneiras</span><strong id="dw-r-guias">8,00 m · 3 barras · 9,00 m comprados</strong></div>
 <div class="linha"><span>Barra de perfil aplicada</span><strong id="dw-r-barra">3,00 m</strong></div>
@@ -145,7 +146,7 @@
 (function(){
 function fmt(v,d){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function num(id){var e=document.getElementById(id);return {el:e,v:parseFloat(String(e.value).replace(',','.'))};}
-var IDS=['dw-r-placas','dw-r-area','dw-r-faces','dw-r-placa','dw-r-montantes','dw-r-guias','dw-r-barra','dw-r-parafusos','dw-r-massa','dw-r-comprada','dw-r-sobra'];
+var IDS=['dw-r-placas','dw-r-area','dw-r-faces','dw-r-placa','dw-r-espacamento','dw-r-montantes','dw-r-guias','dw-r-barra','dw-r-parafusos','dw-r-massa','dw-r-comprada','dw-r-sobra'];
 function limpar(msg){IDS.forEach(function(id){document.getElementById(id).textContent='—';});document.getElementById('dw-erro').textContent=msg;document.getElementById('dw-nota').textContent='Corrija o campo indicado para ver o material do drywall.';}
 function calcular(){
  var compC=num('dw-comprimento'),altC=num('dw-altura'),facesC=num('dw-faces'),largC=num('dw-largura-placa'),placaC=num('dw-comprimento-placa'),espC=num('dw-espacamento'),barraC=num('dw-barra'),parM2C=num('dw-parafusos-m2'),parCxC=num('dw-parafusos-caixa'),massaC=num('dw-massa-m2'),sacoC=num('dw-saco'),perdaC=num('dw-perda');
@@ -180,6 +181,7 @@ function calcular(){
  document.getElementById('dw-r-area').textContent=fmt(area,2)+' m²';
  document.getElementById('dw-r-faces').textContent=fmt(faces,0)+(faces>1?' faces':' face')+' · '+fmt(areaRevestida,2)+' m²';
  document.getElementById('dw-r-placa').textContent=modelo+' · '+fmt(larg,2)+' × '+fmt(placa,2)+' m · '+fmt(areaPlaca,2)+' m²';
+ document.getElementById('dw-r-espacamento').textContent=fmt(esp,0)+' cm';
  document.getElementById('dw-r-montantes').textContent=fmt(linhas,0)+' linhas · '+fmt(metrosMontantes,2)+' m · '+fmt(barrasMontantes,0)+(barrasMontantes>1?' barras':' barra')+' · '+fmt(barrasMontantes*barra,2)+' m comprados';
  document.getElementById('dw-r-guias').textContent=fmt(metrosGuias,2)+' m · '+fmt(barrasGuias,0)+(barrasGuias>1?' barras':' barra')+' · '+fmt(barrasGuias*barra,2)+' m comprados';
  document.getElementById('dw-r-barra').textContent=fmt(barra,2)+' m';
