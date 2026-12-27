@@ -25,3 +25,4 @@ nav{align-items:center}.grupo{position:relative}.grupo-botao{background:transpar
 .selo-breve{color:var(--muted);background:var(--cinza)}.destaque-card{border-color:#86efac;box-shadow:0 4px 16px rgba(20,83,45,.10)}
 .cartao h3{margin:4px 0 8px}.em-breve-texto{color:var(--muted);font-size:14px;font-weight:700}
 @media(max-width:900px){.painel-menu{position:static;min-width:0;box-shadow:none;margin:6px 0}.grupo{flex:1 1 46%}.grupo-botao{width:100%;justify-content:space-between}}
+.escopo{background:var(--verde-claro);border:1px solid #86efac;border-radius:12px;padding:16px;margin:18px 0}.painel h2{font-size:20px}.resultado table.materiais{min-width:0}.resultado table.materiais td:last-child{text-align:right;white-space:nowrap}.resultado table.materiais th:last-child{text-align:right}
