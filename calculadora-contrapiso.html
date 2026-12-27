@@ -178,7 +178,7 @@ if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded'
 <script>
 (function(){var botoes=document.querySelectorAll('.grupo-botao');
 function fechar(exceto){document.querySelectorAll('.grupo').forEach(function(g){var p=g.querySelector('.painel-menu'),b=g.querySelector('.grupo-botao');if(g!==exceto){p.hidden=true;b.setAttribute('aria-expanded','false');}});}
-botoes.forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();var g=b.parentElement,p=g.querySelector('.painel-menu'),abrir=p.hidden;fechar(g);p.hidden=!abrir;b.setAttribute('aria-expanded',abrir?'true':'false');});});
+botoes.forEach(function(b){var g=b.parentElement,p=g.querySelector('.painel-menu');function abrirMenu(){fechar(g);p.hidden=false;b.setAttribute('aria-expanded','true');}b.addEventListener('mouseenter',abrirMenu);b.addEventListener('focus',abrirMenu);g.addEventListener('mouseleave',function(){p.hidden=true;b.setAttribute('aria-expanded','false');});b.addEventListener('click',function(e){e.stopPropagation();var abrir=p.hidden;fechar(g);p.hidden=!abrir;b.setAttribute('aria-expanded',abrir?'true':'false');});});
 document.addEventListener('click',function(){fechar(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){fechar(null);}});
 })();
