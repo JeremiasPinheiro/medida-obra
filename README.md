@@ -4,4 +4,4 @@ Site em construção, repositório privado. Calculadoras de construção, reform
 
 Ainda sem domínio, sem GitHub Pages, sem indexação e sem AdSense. `robots.txt` bloqueia tudo nesta fase e as páginas têm `noindex`.
 
-Páginas iniciais: `index.html`, `calculadora-tijolos.html`, `sobre.html`, `contato.html`, `privacidade.html`, `termos.html`, `style.css`.
+Páginas iniciais: `index.html`, `calculadora-tijolos.html`, `calculadora-muro.html`, `sobre.html`, `contato.html`, `privacidade.html`, `termos.html`, `style.css`.
