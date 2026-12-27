@@ -43,7 +43,7 @@
 <option value="contrapiso">Contrapiso</option>
 <option value="aterro">Aterro e nivelamento</option>
 </select>
-<div class="ajuda">O uso sugere a margem de perda inicial. Aterro pede mais, porque o material compacta; reboco perde mais no transporte e na parede irregular.</div>
+<div class="ajuda">O uso sugere a margem de perda inicial e aparece no resultado. Concreto, argamassa de assentamento e contrapiso usam a mesma margem de 10%, por isso o volume não muda entre eles; reboco usa 15% e aterro 20%.</div>
 <label for="ab-densidade">Densidade solta de referência (kg/m³)</label>
 <input id="ab-densidade" type="number" inputmode="decimal" min="0" max="2500" step="10" value="1450">
 <div class="ajuda">Peso aproximado de um metro cúbico solto do material. Serve para estimar peso e sacos; areia úmida pesa mais que areia seca no mesmo volume.</div>
@@ -65,6 +65,8 @@
 <h2 style="margin-top:0">Quanto pedir</h2>
 <div class="linha destaque"><span>Volume de compra</span><strong id="ab-r-compra">2,20 m³</strong></div>
 <div class="linha"><span>Material</span><strong id="ab-r-material">Areia média</strong></div>
+<div class="linha"><span>Uso</span><strong id="ab-r-uso">Concreto</strong></div>
+<div class="linha"><span>Margem aplicada</span><strong id="ab-r-margem">10%</strong></div>
 <div class="linha"><span>Volume informado</span><strong id="ab-r-volume">2,00 m³</strong></div>
 <div class="linha"><span>Peso estimado do monte</span><strong id="ab-r-peso">3.190 kg</strong></div>
 <div class="linha"><span>Em latas</span><strong id="ab-r-latas">123 latas</strong></div>
@@ -127,7 +129,7 @@
 (function(){
 function fmt(v,d){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function num(id){var e=document.getElementById(id);return {el:e,v:parseFloat(String(e.value).replace(',','.'))};}
-var IDS=['ab-r-compra','ab-r-material','ab-r-volume','ab-r-peso','ab-r-latas','ab-r-carrinhos','ab-r-sacos','ab-r-cacambas'];
+var IDS=['ab-r-compra','ab-r-material','ab-r-uso','ab-r-margem','ab-r-volume','ab-r-peso','ab-r-latas','ab-r-carrinhos','ab-r-sacos','ab-r-cacambas'];
 function limpar(msg){IDS.forEach(function(id){document.getElementById(id).textContent='—';});document.getElementById('ab-erro').textContent=msg;document.getElementById('ab-nota').textContent='Corrija o campo indicado para ver quanto pedir.';}
 function teto(v){return Math.ceil(v-1e-9);}
 var MATERIAIS={
@@ -137,6 +139,7 @@ var MATERIAIS={
  'brita-0':{rotulo:'Brita 0 / pedrisco',densidade:1350}
 };
 var USOS={'concreto':10,'argamassa':10,'reboco':15,'contrapiso':10,'aterro':20};
+var USO_ROTULO={'concreto':'Concreto','argamassa':'Argamassa de assentamento','reboco':'Reboco e revestimento','contrapiso':'Contrapiso','aterro':'Aterro e nivelamento'};
 function calcular(){
  var volC=num('ab-volume'),denC=num('ab-densidade'),lataC=num('ab-lata'),carC=num('ab-carrinho'),sacoC=num('ab-saco'),perdaC=num('ab-perda');
  var campos=[volC,denC,lataC,carC,sacoC,perdaC];
@@ -159,6 +162,8 @@ function calcular(){
  document.getElementById('ab-erro').textContent='';
  document.getElementById('ab-r-compra').textContent=fmt(compra,2)+' m³';
  document.getElementById('ab-r-material').textContent=m.rotulo;
+document.getElementById('ab-r-uso').textContent=USO_ROTULO[document.getElementById('ab-uso').value];
+document.getElementById('ab-r-margem').textContent=fmt(perda,perda%1?1:0)+'%';
  document.getElementById('ab-r-volume').textContent=fmt(vol,2)+' m³';
  document.getElementById('ab-r-peso').textContent=Math.round(peso).toLocaleString('pt-BR')+' kg';
  document.getElementById('ab-r-latas').textContent=latas.toLocaleString('pt-BR')+(latas>1?' latas':' lata');
