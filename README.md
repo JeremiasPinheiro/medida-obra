@@ -1,6 +1,6 @@
 # Medida Obra
 
-Site em construção, repositório privado. Calculadoras de construção, reforma e manutenção residencial.
+Site ainda não publicado, repositório privado. Calculadoras de construção, reforma e manutenção residencial.
 
 Domínio `medidaobra.com.br` registrado e pago, com expiração em 27/12/2027. DNS ainda não configurado: será apontado depois, quando o site estiver pronto para publicar. Sem GitHub Pages, sem indexação e sem AdSense nesta fase. `robots.txt` bloqueia tudo e as páginas têm `noindex`.
 
