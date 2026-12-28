@@ -88,8 +88,8 @@
 <div class="linha"><span>Montantes ou perfis principais</span><strong id="dw-r-montantes">8 linhas · 21,60 m · 8 barras · 24,00 m comprados</strong></div>
 <div class="linha"><span>Guias ou cantoneiras</span><strong id="dw-r-guias">8,00 m · 3 barras · 9,00 m comprados</strong></div>
 <div class="linha"><span>Barra de perfil aplicada</span><strong id="dw-r-barra">3,00 m</strong></div>
-<div class="linha"><span>Parafusos placa-perfil</span><strong id="dw-r-parafusos">428 parafusos · 1 caixa</strong></div>
-<div class="linha"><span>Massa de junta</span><strong id="dw-r-massa">11,88 kg · 1 saco</strong></div>
+<div class="linha"><span>Parafusos placa-perfil</span><strong id="dw-r-parafusos">428 parafusos · 1 caixa · 500 comprados · sobra 72</strong></div>
+<div class="linha"><span>Massa de junta</span><strong id="dw-r-massa">11,88 kg · 1 saco · 20,00 kg comprados · sobra 8,12 kg</strong></div>
 <div class="linha"><span>Área comprada em placas</span><strong id="dw-r-comprada">25,92 m²</strong></div>
 <div class="linha"><span>Sobra de placa</span><strong id="dw-r-sobra">4,32 m²</strong></div>
 <p class="nota" id="dw-nota">Compre placas do mesmo tipo e lote, confira a espessura e guarde a sobra para reparo. Reforço para porta, televisão e armário não entra nesta conta.</p>
@@ -185,8 +185,8 @@ function calcular(){
  document.getElementById('dw-r-montantes').textContent=fmt(linhas,0)+' linhas · '+fmt(metrosMontantes,2)+' m · '+fmt(barrasMontantes,0)+(barrasMontantes>1?' barras':' barra')+' · '+fmt(barrasMontantes*barra,2)+' m comprados';
  document.getElementById('dw-r-guias').textContent=fmt(metrosGuias,2)+' m · '+fmt(barrasGuias,0)+(barrasGuias>1?' barras':' barra')+' · '+fmt(barrasGuias*barra,2)+' m comprados';
  document.getElementById('dw-r-barra').textContent=fmt(barra,2)+' m';
- document.getElementById('dw-r-parafusos').textContent=fmt(parafusos,0)+' parafusos · '+fmt(caixas,0)+(caixas>1?' caixas':' caixa');
- document.getElementById('dw-r-massa').textContent=fmt(massa,2)+' kg · '+fmt(sacos,0)+(sacos>1?' sacos':' saco');
+ document.getElementById('dw-r-parafusos').textContent=fmt(parafusos,0)+' parafusos · '+fmt(caixas,0)+(caixas>1?' caixas':' caixa')+' · '+fmt(caixas*parCx,0)+' comprados · sobra '+fmt(caixas*parCx-parafusos,0);
+ document.getElementById('dw-r-massa').textContent=fmt(massa,2)+' kg · '+fmt(sacos,0)+(sacos>1?' sacos':' saco')+' · '+fmt(sacos*saco,2)+' kg comprados · sobra '+fmt(sacos*saco-massa,2)+' kg';
  document.getElementById('dw-r-comprada').textContent=fmt(comprada,2)+' m²';
  document.getElementById('dw-r-sobra').textContent=fmt(sobra,2)+' m²';
  document.getElementById('dw-nota').textContent=aplicacao==='forro'?'No forro, as guias viram cantoneira no perímetro e os perfis principais pedem tirantes, fora desta conta. Luminária pesada pede reforço próprio.':'Compre placas do mesmo tipo e lote, confira a espessura e guarde a sobra para reparo. Reforço para porta, televisão e armário não entra nesta conta.';

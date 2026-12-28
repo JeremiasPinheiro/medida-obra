@@ -68,6 +68,8 @@
 <div class="linha"><span>Metros lineares de lâmina</span><strong id="fp-r-linear">60,00 m</strong></div>
 <div class="linha"><span>Barra de perfil aplicada</span><strong id="fp-r-barra">6,00 m</strong></div>
 <div class="linha"><span>Cantoneira (perímetro)</span><strong id="fp-r-cantoneira">14,00 m · 3 barras · 18,00 m comprados</strong></div>
+<div class="linha"><span>Espaçamento aplicado</span><strong id="fp-r-espacamento">60 cm</strong></div>
+<div class="linha"><span>Margem aplicada</span><strong id="fp-r-margem">10% · 66,00 m de lâmina com perda</strong></div>
 <div class="linha"><span>Perfis de sustentação</span><strong id="fp-r-perfis">8 linhas · 24,00 m · 5 barras · 30,00 m comprados</strong></div>
 <div class="linha"><span>Área comprada em lâminas</span><strong id="fp-r-comprada">13,20 m²</strong></div>
 <div class="linha"><span>Sobra de lâmina</span><strong id="fp-r-sobra">6,00 m</strong></div>
@@ -126,7 +128,7 @@
 (function(){
 function fmt(v,d){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function num(id){var e=document.getElementById(id);return {el:e,v:parseFloat(String(e.value).replace(',','.'))};}
-var IDS=['fp-r-laminas','fp-r-area','fp-r-faixas','fp-r-linear','fp-r-barra','fp-r-cantoneira','fp-r-perfis','fp-r-comprada','fp-r-sobra'];
+var IDS=['fp-r-laminas','fp-r-area','fp-r-faixas','fp-r-linear','fp-r-barra','fp-r-cantoneira','fp-r-espacamento','fp-r-margem','fp-r-perfis','fp-r-comprada','fp-r-sobra'];
 function limpar(msg){IDS.forEach(function(id){document.getElementById(id).textContent='—';});document.getElementById('fp-erro').textContent=msg;document.getElementById('fp-nota').textContent='Corrija o campo indicado para ver o material do forro.';}
 function calcular(){
  var compC=num('fp-comprimento'),largC=num('fp-largura'),lamC=num('fp-largura-lamina'),pecaC=num('fp-comprimento-lamina'),espC=num('fp-espacamento'),barraC=num('fp-barra'),perdaC=num('fp-perda');
@@ -161,6 +163,8 @@ function calcular(){
  document.getElementById('fp-r-linear').textContent=fmt(linear,2)+' m';
  document.getElementById('fp-r-barra').textContent=fmt(barra,2)+' m';
  document.getElementById('fp-r-cantoneira').textContent=fmt(perimetro,2)+' m · '+fmt(cantoneiras,0)+(cantoneiras>1?' barras':' barra')+' · '+fmt(cantoneiras*barra,2)+' m comprados';
+ document.getElementById('fp-r-espacamento').textContent=fmt(esp,esp%1?1:0)+' cm';
+ document.getElementById('fp-r-margem').textContent=fmt(perda,perda%1?1:0)+'% · '+fmt(linear*(1+perda/100),2)+' m de lâmina com perda';
  document.getElementById('fp-r-perfis').textContent=fmt(linhas,0)+' linhas · '+fmt(metrosPerfil,2)+' m · '+fmt(barrasPerfil,0)+(barrasPerfil>1?' barras':' barra')+' · '+fmt(barrasPerfil*barra,2)+' m comprados';
  document.getElementById('fp-r-comprada').textContent=fmt(comprada,2)+' m²';
  document.getElementById('fp-r-sobra').textContent=fmt(sobra,2)+' m';

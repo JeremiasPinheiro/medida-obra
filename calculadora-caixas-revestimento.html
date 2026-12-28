@@ -61,7 +61,7 @@
 <div class="linha"><span>Área líquida</span><strong id="cr-r-liquida">17,00 m²</strong></div>
 <div class="linha"><span>Área de compra com margem</span><strong id="cr-r-compra">18,70 m²</strong></div>
 <div class="linha"><span>Peças necessárias</span><strong id="cr-r-pecas">103 peças</strong></div>
-<div class="linha"><span>Área de cada peça com junta</span><strong id="cr-r-peca">0,18 m²</strong></div>
+<div class="linha"><span>Área de cada peça com junta</span><strong id="cr-r-peca">0,1818 m² · junta 2,0 mm</strong></div>
 <div class="linha"><span>Rendimento da caixa</span><strong id="cr-r-rendimento">1,80 m²</strong></div>
 <div class="linha"><span>Peças compradas</span><strong id="cr-r-compradas">110 peças</strong></div>
 <div class="linha"><span>Sobra de área</span><strong id="cr-r-sobra-area">1,10 m²</strong></div>
@@ -160,7 +160,7 @@ function calcular(){
  document.getElementById('cr-r-liquida').textContent=fmt(liquida,2)+' m²';
  document.getElementById('cr-r-compra').textContent=fmt(compra,2)+' m²';
  document.getElementById('cr-r-pecas').textContent=pecas.toLocaleString('pt-BR')+(pecas>1?' peças':' peça');
- document.getElementById('cr-r-peca').textContent=fmt(areaPeca,2)+' m²';
+ document.getElementById('cr-r-peca').textContent=fmt(areaPeca,4)+' m² · junta '+fmt(junta,1)+' mm';
  document.getElementById('cr-r-rendimento').textContent=fmt(rend,2)+' m²';
  document.getElementById('cr-r-compradas').textContent=compradas.toLocaleString('pt-BR')+(compradas>1?' peças':' peça');
  document.getElementById('cr-r-sobra-area').textContent=fmt(sobraArea,2)+' m²';

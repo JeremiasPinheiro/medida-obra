@@ -54,7 +54,7 @@
 <div class="linha"><span>Área com margem de perda</span><strong id="p-r-area-perda">22,00 m²</strong></div>
 <div class="linha"><span>Peças estimadas com margem</span><strong id="p-r-pecas">61 peças</strong></div>
 <div class="linha"><span>Peças sem margem</span><strong id="p-r-pecas-sem">56 peças</strong></div>
-<div class="linha"><span>Área de uma peça com junta</span><strong id="p-r-peca">0,36 m²</strong></div>
+<div class="linha"><span>Área de uma peça com junta</span><strong id="p-r-peca">0,3624 m² · junta 2,0 mm</strong></div>
 <div class="linha"><span>Área total comprada</span><strong id="p-r-comprada">22,00 m²</strong></div>
 <div class="linha"><span>Sobra estimada</span><strong id="p-r-sobra">2,00 m²</strong></div>
 <p class="nota" id="p-nota">Confira lote, tonalidade e calibre iguais em todas as caixas antes de abrir. Guarde a sobra identificada para reparos futuros.</p>
@@ -138,7 +138,7 @@ function calcular(){
  document.getElementById('p-r-area-perda').textContent=fmt(areaPerda,2)+' m²';
  document.getElementById('p-r-pecas').textContent=pecas+(pecas>1?' peças':' peça');
  document.getElementById('p-r-pecas-sem').textContent=pecasSem+(pecasSem>1?' peças':' peça');
- document.getElementById('p-r-peca').textContent=fmt(peca,2)+' m²';
+ document.getElementById('p-r-peca').textContent=fmt(peca,4)+' m² · junta '+fmt(junta,1)+' mm';
  document.getElementById('p-r-comprada').textContent=fmt(comprada,2)+' m²';
  document.getElementById('p-r-sobra').textContent=fmt(sobra,2)+' m²';
  document.getElementById('p-nota').textContent='Confira lote, tonalidade e calibre iguais em todas as caixas antes de abrir. Guarde a sobra identificada para reparos futuros.';

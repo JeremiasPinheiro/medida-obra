@@ -69,7 +69,7 @@
 <div class="linha"><span>Área bruta do fechamento</span><strong id="m-r-bruta">22,00 m²</strong></div>
 <div class="linha"><span>Área do portão descontada</span><strong id="m-r-portao">3,00 m²</strong></div>
 <div class="linha"><span>Área líquida de alvenaria</span><strong id="m-r-liquida">19,00 m²</strong></div>
-<div class="linha"><span>Vãos entre pilaretes</span><strong id="m-r-vaos">4 vãos</strong></div>
+<div class="linha"><span>Vãos entre pilaretes</span><strong id="m-r-vaos">4 vãos de 2,50 m · espaçamento pedido 3,00 m</strong></div>
 <div class="linha"><span>Pilaretes estimados</span><strong id="m-r-pilaretes">5 pilaretes</strong></div>
 <div class="tabela-wrap"><table class="materiais">
 <thead><tr><th>Material para comprar</th><th>Quantidade</th></tr></thead>
@@ -81,7 +81,7 @@
 <tr><td>Areia</td><td><strong id="m-r-areia">0,85 m³</strong></td></tr>
 <tr><td>Brita</td><td><strong id="m-r-brita">0,52 m³</strong></td></tr>
 </tbody></table></div>
-<p class="nota" id="m-nota">Lista já com a margem de perda. Fundação, aço, reboco e portão não estão incluídos; confira as premissas abaixo.</p>
+<p class="nota" id="m-nota">Lista já com a margem de perda, incluindo cinta superior. Fundação, aço, reboco e portão não estão incluídos.</p>
 </div>
 </section>
 
@@ -169,7 +169,7 @@ function calcular(){
  document.getElementById('m-r-bruta').textContent=fmt(bruta,2)+' m²';
  document.getElementById('m-r-portao').textContent=fmt(portao,2)+' m²';
  document.getElementById('m-r-liquida').textContent=fmt(liquida,2)+' m²';
- document.getElementById('m-r-vaos').textContent=vaos.toLocaleString('pt-BR')+' vãos';
+ document.getElementById('m-r-vaos').textContent=vaos.toLocaleString('pt-BR')+' vãos de '+fmt(comp/vaos,2)+' m · espaçamento pedido '+fmt(esp,2)+' m';
  document.getElementById('m-r-pilaretes').textContent=pilaretes.toLocaleString('pt-BR')+' pilaretes';
  document.getElementById('m-r-blocos').textContent=blocos.toLocaleString('pt-BR')+' peças';
  document.getElementById('m-r-argamassa').textContent=fmt(arg,2)+' m³';

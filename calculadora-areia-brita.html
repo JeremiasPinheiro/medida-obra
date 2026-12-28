@@ -70,7 +70,7 @@
 <div class="linha"><span>Volume informado</span><strong id="ab-r-volume">2,00 m³</strong></div>
 <div class="linha"><span>Peso estimado do monte</span><strong id="ab-r-peso">3.190 kg</strong></div>
 <div class="linha"><span>Em latas</span><strong id="ab-r-latas">123 latas</strong></div>
-<div class="linha"><span>Em carrinhos de mão</span><strong id="ab-r-carrinhos">37 carrinhos</strong></div>
+<div class="linha"><span>Em carrinhos de mão</span><strong id="ab-r-carrinhos">37 carrinhos · 36,7 viagens de 60 L</strong></div>
 <div class="linha"><span>Em sacos ensacados</span><strong id="ab-r-sacos">160 sacos</strong></div>
 <div class="linha"><span>Em caçambas de 5 m³</span><strong id="ab-r-cacambas">1 caçamba</strong></div>
 <p class="nota" id="ab-nota">Confirme tamanho de lata, carrinho e caçamba e a forma de medir o metro cúbico com o depósito antes de fechar o pedido.</p>
@@ -167,7 +167,7 @@ document.getElementById('ab-r-margem').textContent=fmt(perda,perda%1?1:0)+'%';
  document.getElementById('ab-r-volume').textContent=fmt(vol,2)+' m³';
  document.getElementById('ab-r-peso').textContent=Math.round(peso).toLocaleString('pt-BR')+' kg';
  document.getElementById('ab-r-latas').textContent=latas.toLocaleString('pt-BR')+(latas>1?' latas':' lata');
- document.getElementById('ab-r-carrinhos').textContent=carrinhos.toLocaleString('pt-BR')+(carrinhos>1?' carrinhos':' carrinho');
+ document.getElementById('ab-r-carrinhos').textContent=carrinhos.toLocaleString('pt-BR')+(carrinhos>1?' carrinhos':' carrinho')+' · '+fmt(litros/car,1)+' viagens de '+fmt(car,car%1?1:0)+' L';
  document.getElementById('ab-r-sacos').textContent=sacos.toLocaleString('pt-BR')+(sacos>1?' sacos':' saco');
  document.getElementById('ab-r-cacambas').textContent=cacambas.toLocaleString('pt-BR')+(cacambas>1?' caçambas':' caçamba');
  document.getElementById('ab-nota').textContent='Confirme tamanho de lata, carrinho e caçamba e a forma de medir o metro cúbico com o depósito antes de fechar o pedido.';

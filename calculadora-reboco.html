@@ -66,7 +66,7 @@
 <div class="linha"><span>Volume com margem</span><strong id="rb-r-volume-margem">0,92 m³</strong></div>
 <div class="linha"><span>Traço aplicado</span><strong id="rb-r-traco">1 : 2 : 8 com cal</strong></div>
 <div class="linha"><span>Cimento necessário</span><strong id="rb-r-cimento-kg">165,60 kg</strong></div>
-<div class="linha"><span>Sacos de cal</span><strong id="rb-r-sacos-cal">7 sacos (128,80 kg)</strong></div>
+<div class="linha"><span>Sacos de cal</span><strong id="rb-r-sacos-cal">7 sacos · 128,80 kg necessários · 140,00 kg comprados · sobra 11,20 kg</strong></div>
 <div class="linha"><span>Areia solta</span><strong id="rb-r-areia">0,87 m³</strong></div>
 <div class="linha"><span>Sobra de cimento</span><strong id="rb-r-sobra">34,40 kg</strong></div>
 <p class="nota" id="rb-nota">Confira traço, espessura e preparo da base com o pedreiro responsável. Chapisco, cura e umidade da parede mudam o resultado do serviço.</p>
@@ -166,7 +166,7 @@ function calcular(){
  document.getElementById('rb-r-volume-margem').textContent=fmt(volumeMargem,2)+' m³';
  document.getElementById('rb-r-traco').textContent=traco.rotulo;
  document.getElementById('rb-r-cimento-kg').textContent=fmt(cimentoKg,2)+' kg';
- document.getElementById('rb-r-sacos-cal').textContent=calKg>0?sacosCal.toLocaleString('pt-BR')+(sacosCal>1?' sacos':' saco')+' ('+fmt(calKg,2)+' kg)':'0 sacos (sem cal)';
+ document.getElementById('rb-r-sacos-cal').textContent=calKg>0?sacosCal.toLocaleString('pt-BR')+(sacosCal>1?' sacos':' saco')+' · '+fmt(calKg,2)+' kg necessários · '+fmt(sacosCal*sacoCal,2)+' kg comprados · sobra '+fmt(sacosCal*sacoCal-calKg,2)+' kg':'0 sacos (sem cal)';
  document.getElementById('rb-r-areia').textContent=fmt(areia,2)+' m³';
  document.getElementById('rb-r-sobra').textContent=fmt(sobra,2)+' kg';
  document.getElementById('rb-nota').textContent='Confira traço, espessura e preparo da base com o pedreiro responsável. Chapisco, cura e umidade da parede mudam o resultado do serviço.';

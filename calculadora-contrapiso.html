@@ -61,7 +61,7 @@
 <div class="linha"><span>Volume com margem</span><strong id="cp-r-compra">0,88 m³</strong></div>
 <div class="linha"><span>Traço aplicado</span><strong id="cp-r-traco">1 : 4</strong></div>
 <div class="linha"><span>Cimento necessário</span><strong id="cp-r-cimento">281,60 kg</strong></div>
-<div class="linha"><span>Areia solta</span><strong id="cp-r-areia">0,92 m³</strong></div>
+<div class="linha"><span>Areia solta</span><strong id="cp-r-areia">0,915 m³ · 915 L</strong></div>
 <div class="linha"><span>Sobra de cimento</span><strong id="cp-r-sobra">18,40 kg</strong></div>
 <p class="nota" id="cp-nota">Confirme espessura média e traço com o responsável pelo serviço antes de comprar. Areia solta pode ser convertida em latas e carrinhos.</p>
 </div>
@@ -156,7 +156,7 @@ function calcular(){
  document.getElementById('cp-r-compra').textContent=fmt(compra,2)+' m³';
  document.getElementById('cp-r-traco').textContent=t.rotulo;
  document.getElementById('cp-r-cimento').textContent=fmt(cimento,2)+' kg';
- document.getElementById('cp-r-areia').textContent=fmt(areia,2)+' m³';
+ document.getElementById('cp-r-areia').textContent=fmt(areia,3)+' m³ · '+fmt(areia*1000,0)+' L';
  document.getElementById('cp-r-sobra').textContent=fmt(sobra,2)+' kg';
  document.getElementById('cp-nota').textContent='Confirme espessura média e traço com o responsável pelo serviço antes de comprar. Areia solta pode ser convertida em latas e carrinhos.';
 }
