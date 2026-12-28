@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consumo de energia dos equipamentos da obra | Medida Obra</title>
+<meta name="description" content="Calcule kWh e custo de betoneira, serra, compressor e outros equipamentos da obra pela potência, horas, dias e tarifa.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Consumo de energia dos equipamentos da obra | Medida Obra">
+<meta property="og:description" content="Calcule kWh e custo de betoneira, serra, compressor e outros equipamentos da obra pela potência, horas, dias e tarifa.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de consumo energético da obra", "inLanguage": "pt-BR", "description": "Calcule kWh e custo de betoneira, serra, compressor e outros equipamentos da obra pela potência, horas, dias e tarifa.", "publisher": {"@type": "Organization", "name": "Equipe Medida Obra"}, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web"}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="topo"><a class="marca" href="index.html">Medida Obra<span class="slogan">Meça, calcule e compre na medida.</span></a><nav aria-label="Navegação principal"><a href="index.html" class="">Início</a><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Alvenaria e concreto ▾</button><div class="painel-menu" hidden><a href="calculadora-tijolos.html">Calculadora de tijolos e blocos</a><a href="calculadora-muro.html">Calculadora de materiais para muro</a><a href="calculadora-cimento.html">Calculadora de cimento</a><a href="calculadora-concreto.html">Calculadora de concreto</a><a href="calculadora-areia-brita.html">Calculadora de areia e brita</a><a href="calculadora-contrapiso.html">Calculadora de contrapiso</a></div></div><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Pintura e acabamento ▾</button><div class="painel-menu" hidden><a href="calculadora-tinta.html">Calculadora de tinta</a><a href="calculadora-massa-corrida.html">Calculadora de massa corrida</a><a href="calculadora-selador.html">Calculadora de selador</a><a href="calculadora-reboco.html">Calculadora de reboco</a><a href="calculadora-chapisco.html">Calculadora de chapisco</a><a href="calculadora-rodape.html">Calculadora de rodapé</a></div></div><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Pisos e revestimentos ▾</button><div class="painel-menu" hidden><a href="calculadora-piso.html">Calculadora de pisos e porcelanatos</a><a href="calculadora-caixas-revestimento.html">Calculadora de caixas de revestimento</a><a href="calculadora-argamassa.html">Calculadora de argamassa</a><a href="calculadora-rejunte.html">Calculadora de rejunte</a><a href="calculadora-papel-parede.html">Calculadora de papel de parede</a></div></div><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Telhados e coberturas ▾</button><div class="painel-menu" hidden><a href="calculadora-telhas.html">Calculadora de telhas</a><a href="calculadora-area-telhado.html">Calculadora de área de telhado</a><a href="calculadora-forro-pvc.html">Calculadora de forro de PVC</a><a href="calculadora-drywall.html">Calculadora de drywall</a></div></div><div class="grupo categoria-ativa"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Instalações residenciais ▾</button><div class="painel-menu" hidden><a href="calculadora-caixa-agua.html">Calculadora de caixa d'água</a><a href="calculadora-iluminacao.html">Calculadora de iluminação</a><a href="calculadora-btus.html">Calculadora de BTUs</a><a href="calculadora-consumo-obra.html" class="ativo" aria-current="page">Calculadora de consumo energético da obra</a></div></div><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Planejamento de reforma ▾</button><div class="painel-menu" hidden><span class="em-breve">Calculadora de área de cômodos <em>em breve</em></span><span class="em-breve">Minha Obra: materiais por ambiente <em>em breve</em></span><span class="em-breve">Planejador de orçamento de reforma <em>em breve</em></span><span class="em-breve">Comparador de desperdício <em>em breve</em></span><span class="em-breve">Planejador de etapas da obra <em>em breve</em></span></div></div></nav></div></header>
+<main>
+<h1>Consumo energético da obra: kWh e custo dos equipamentos</h1>
+<p class="meta">Equipe Medida Obra · Atualizado em 27 de dezembro de 2026</p>
+<div class="escopo"><strong>Escopo desta calculadora:</strong> estimar quantos quilowatts-hora um equipamento de obra consome por dia e no período inteiro do serviço, e quanto isso custa na tarifa que você declarar. Serve para betoneira, serra circular, furadeira, martelete, compressor, bomba, lixadeira e soldadora, a partir da potência da placa, das horas de uso por dia, dos dias de obra e do fator de carga real do motor. Ela não dimensiona fio, disjuntor, quadro, gerador nem instalação provisória, não mede o consumo real com instrumento e não substitui a conta da concessionária nem a orientação de eletricista habilitado. Para planejar o restante do serviço, combine com as calculadoras de <a href="calculadora-concreto.html">concreto</a>, <a href="calculadora-cimento.html">cimento</a>, <a href="calculadora-btus.html">BTUs do ar-condicionado</a> e <a href="calculadora-iluminacao.html">iluminação por ambiente</a>.</div>
+<p>Energia em obra costuma entrar no orçamento como um número chutado, quando entra. A betoneira gira o dia inteiro, o compressor parte e para, a serra corta em rajadas curtas e a bomba trabalha enquanto houver água para tirar. No fim do mês, a conta chega maior que a do consumo normal da casa e ninguém sabe dizer qual equipamento pesou, quanto custou cada dia de serviço ou se valia a pena alugar um gerador, negociar o uso da energia do vizinho ou simplesmente organizar melhor os horários de trabalho. A resposta não exige instrumento caro: exige a potência da placa do equipamento, uma estimativa honesta das horas ligadas e a tarifa da sua conta de luz.</p>
+<p>Esta página faz essa conta mostrando cada parcela. Você escolhe o equipamento, confirma ou corrige a potência em watts, declara quantos equipamentos iguais trabalham juntos, quantas horas por dia eles realmente funcionam, quantos dias dura a etapa e qual é o fator de carga, porque motor de obra raramente trabalha o tempo todo na potência máxima da placa. A calculadora devolve o consumo por dia, o consumo do período, o custo por dia, o custo total, o custo por hora de uso e a potência total ligada ao mesmo tempo. Com isso dá para orçar a energia como item do serviço, comparar equipamento elétrico com equipamento a gasolina ou diesel e perceber, antes da conta chegar, onde o desperdício está escondido.</p>
+<section class="calc" aria-label="Calculadora de consumo energético da obra">
+<div class="painel">
+<h2 style="margin-top:0">Equipamento, uso e tarifa</h2>
+<label for="co-equipamento">Equipamento da obra</label>
+<select id="co-equipamento">
+<option value="betoneira|1500" selected>Betoneira</option>
+<option value="serra|1200">Serra circular</option>
+<option value="furadeira|650">Furadeira</option>
+<option value="martelete|1500">Martelete</option>
+<option value="compressor|2200">Compressor de ar</option>
+<option value="bomba|750">Bomba de água</option>
+<option value="lixadeira|850">Lixadeira</option>
+<option value="soldadora|3000">Soldadora inversora</option>
+</select>
+<div class="ajuda">Trocar o equipamento sugere a potência típica abaixo, que continua editável. A placa do seu equipamento manda mais que qualquer tabela: confira os watts ou os cavalos escritos nela.</div>
+<label for="co-quantidade">Quantidade de equipamentos iguais</label>
+<input id="co-quantidade" type="number" inputmode="decimal" min="0" max="100" step="1" value="1">
+<div class="ajuda">Duas betoneiras iguais trabalhando juntas consomem o dobro de uma. Equipamentos diferentes se calculam em rodadas separadas e os resultados se somam.</div>
+<label for="co-potencia">Potência de cada equipamento (W)</label>
+<input id="co-potencia" type="number" inputmode="decimal" min="0" max="100000" step="10" value="1500">
+<div class="ajuda">Potência elétrica da placa, em watts. Se a placa vier em cavalos, um cavalo equivale a cerca de 736 watts de potência mecânica, e o consumo elétrico do motor é um pouco maior por causa do rendimento.</div>
+<label for="co-horas">Horas de uso por dia (h)</label>
+<input id="co-horas" type="number" inputmode="decimal" min="0" max="24" step="0.5" value="6">
+<div class="ajuda">Horas em que o equipamento está efetivamente trabalhando, não o tempo em que ele fica na obra. Serra que corta dez minutos por hora soma uma hora de uso num dia de seis horas de serviço.</div>
+<label for="co-dias">Dias de uso no período (dias)</label>
+<input id="co-dias" type="number" inputmode="decimal" min="0" max="3650" step="1" value="20">
+<div class="ajuda">Dias em que o equipamento trabalha nessa etapa: uma concretagem de um dia, um mês de alvenaria ou a obra inteira. O custo do período multiplica o custo do dia por esse número.</div>
+<label for="co-fator">Fator de carga médio (%)</label>
+<input id="co-fator" type="number" inputmode="decimal" min="0" max="100" step="5" value="70">
+<div class="ajuda">Quanto da potência da placa o equipamento usa em média enquanto trabalha. Betoneira cheia e compressor carregando ficam perto do máximo; furadeira e serra em uso intermitente ficam bem abaixo. Setenta por cento é um ponto de partida equilibrado para motor de obra.</div>
+<label for="co-tarifa">Tarifa de energia (R$ por kWh)</label>
+<input id="co-tarifa" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="0.90">
+<div class="ajuda">Pegue o valor efetivo da sua conta: divida o total a pagar, sem multas e parcelamentos, pelos kWh consumidos no mês. Assim a tarifa já inclui impostos e bandeira, e o custo estimado conversa com a conta real.</div>
+<p class="erro" id="co-erro" aria-live="polite"></p>
+</div>
+<div class="painel resultado" aria-live="polite">
+<h2 style="margin-top:0">Consumo e custo estimados</h2>
+<div class="linha destaque"><span>Custo no período</span><strong id="co-r-custo-periodo">R$ 113,40</strong></div>
+<div class="linha"><span>Equipamento aplicado</span><strong id="co-r-equipamento">Betoneira · 1 equipamento</strong></div>
+<div class="linha"><span>Potência aplicada</span><strong id="co-r-potencia">1.500 W cada · 1,50 kW no total</strong></div>
+<div class="linha"><span>Uso aplicado</span><strong id="co-r-uso">6 h por dia · 20 dias · 120 h no total</strong></div>
+<div class="linha"><span>Fator de carga aplicado</span><strong id="co-r-fator">70% · 1.050 W médios por equipamento</strong></div>
+<div class="linha"><span>Consumo por dia</span><strong id="co-r-kwh-dia">6,30 kWh por dia</strong></div>
+<div class="linha"><span>Consumo no período</span><strong id="co-r-kwh-periodo">126,00 kWh</strong></div>
+<div class="linha"><span>Custo por dia</span><strong id="co-r-custo-dia">R$ 5,67 por dia</strong></div>
+<div class="linha"><span>Custo por hora de uso</span><strong id="co-r-custo-hora">R$ 0,945 por hora</strong></div>
+<div class="linha"><span>Tarifa aplicada</span><strong id="co-r-tarifa">R$ 0,90 por kWh</strong></div>
+<p class="nota" id="co-nota">Confira a tarifa na sua conta de luz: o valor efetivo, com impostos e bandeira, costuma ser bem maior que a tarifa básica anunciada.</p>
+</div>
+</section>
+<h2>Como usar, campo a campo</h2>
+<p><strong>Equipamento</strong> é o ponto de partida, não a verdade final. A lista sugere potências típicas de equipamentos comuns de obra residencial: betoneira perto de 1.500 watts, serra circular perto de 1.200, furadeira perto de 650, martelete perto de 1.500, compressor perto de 2.200, bomba perto de 750, lixadeira perto de 850 e soldadora inversora perto de 3.000 watts em trabalho. Dois equipamentos com o mesmo nome podem ter potências bem diferentes conforme o tamanho, então a placa manda: se a sua betoneira é de 400 litros com motor de dois cavalos, a potência fica perto de 1.500 watts; se é pequena, de uso doméstico, pode ficar abaixo de 800. Trocar o equipamento atualiza a potência sugerida, e você corrige o número em seguida se a placa disser outra coisa.</p>
+<p><strong>Quantidade</strong> multiplica tudo: dois compressores iguais ligados no mesmo período consomem o dobro de um, e três furadeiras em frentes diferentes de serviço também. O cuidado é não misturar equipamentos diferentes na mesma conta como se fossem iguais. Betoneira e serra têm potência, horas e fator de carga próprios; rode a calculadora uma vez para cada um e some os custos do período. É assim que se monta a lista de energia da obra inteira, equipamento por equipamento, do mesmo jeito que se monta a lista de material: item a item, com premissa declarada, em vez de um número único chutado para o conjunto.</p>
+<p><strong>Potência</strong> é o dado da placa, em watts elétricos. Quando a placa vem em cavalos, a conversão de referência é um cavalo para cerca de 736 watts de potência mecânica entregue no eixo, e o motor consome um pouco mais que isso da rede por causa das perdas internas. Para estimativa de custo, usar os cavalos convertidos já coloca a conta na ordem de grandeza certa. Quando a placa vem em ampères, a potência aproximada é a tensão vezes a corrente, lembrando que motor tem fator de potência abaixo de um e a conta simples superestima um pouco. Na dúvida entre dois números, use o maior para orçar e o menor para comparar: a diferença entre eles é a sua margem de incerteza declarada.</p>
+<p><strong>Horas por dia</strong> é onde a estimativa ganha ou perde honestidade. Equipamento presente na obra não é equipamento ligado. A serra circular que corta tábua e ripa em rajadas pode somar quarenta minutos de corte num dia inteiro de carpintaria, enquanto a betoneira em dia de concretagem gira quase sem parar e a bomba de recalque trabalha enquanto houver nível para baixar. Declarar oito horas para tudo, só porque o expediente tem oito horas, infla a conta e esconde o equipamento que realmente pesa. Observe um dia típico de cada etapa e anote o tempo de trabalho efetivo; meia hora de diferença por dia, repetida por vinte dias, muda o período inteiro.</p>
+<p><strong>Dias de uso</strong> transforma custo diário em custo de etapa. Uma concretagem pode usar a betoneira por dois dias intensos, a alvenaria pode usar a mesma betoneira por um mês em ritmo menor e a reforma inteira pode somar noventa dias de equipamentos variados. Rode a conta por etapa, com as horas típicas de cada uma, em vez de forçar uma média única para a obra toda. É esse recorte que permite responder perguntas práticas: quanto custa a energia da laje, quanto custa manter o compressor durante a pintura, quanto a bomba consome até a drenagem terminar.</p>
+<p><strong>Fator de carga</strong> corrige a ilusão de que motor trabalha sempre no máximo da placa. Betoneira girando cheia, compressor carregando o reservatório e bomba vencendo altura trabalham perto da potência nominal. Furadeira, serra e lixadeira trabalham em rajadas, com o motor girando livre entre um corte e outro, e a média cai bastante. Soldadora inversora depende da corrente ajustada e do ciclo de trabalho do eletrodo. Setenta por cento é um meio-termo razoável para motor de obra em uso contínuo moderado; para ferramenta intermitente, quarenta a sessenta por cento costuma representar melhor a média. O campo existe para você declarar essa premissa em vez de escondê-la.</p>
+<p><strong>Tarifa</strong> deve ser a efetiva, não a básica. A conta de luz soma tarifa de energia, tarifa de uso do sistema, impostos e bandeira tarifária, e o valor que realmente sai do bolso por cada quilowatt-hora é o total a pagar dividido pelos quilowatts-hora do mês, descontando multas, parcelamentos e serviços avulsos. Em muitas cidades esse valor efetivo passa de noventa centavos e pode passar de um real por quilowatt-hora em bandeira vermelha. Usar a tarifa básica anunciada subestima o custo da obra em trinta por cento ou mais, e é por isso que tanta gente se assusta com a conta no fim do mês mesmo tendo feito a conta antes.</p>
+<h2>A fórmula, sem mistério</h2>
+<p>A potência total em quilowatts é a quantidade de equipamentos vezes a potência de cada um em watts, dividida por mil. O consumo por dia, em quilowatts-hora, é a potência total vezes as horas de uso por dia vezes o fator de carga dividido por cem. O consumo do período é o consumo por dia vezes os dias de uso. O custo por dia é o consumo por dia vezes a tarifa, o custo do período é o consumo do período vezes a tarifa e o custo por hora de uso é a potência total vezes o fator de carga vezes a tarifa. As horas totais são as horas por dia vezes os dias, e a potência média por equipamento é a potência da placa vezes o fator de carga, para você enxergar o que o motor realmente puxa em média enquanto trabalha.</p>
+<p>Repare no que a fórmula não faz: ela não mede corrente de partida, não conhece o rendimento exato do motor, não sabe se a tensão da obra está baixa fazendo o equipamento forçar e não prevê o uso que ninguém declarou, como o refletor esquecido ligado a noite inteira. É uma estimativa de planejamento, boa para orçar, comparar e decidir, e não uma medição. Quem precisa do número exato instala um medidor no quadro provisório da obra e lê o consumo real por etapa, que é também o jeito mais justo de dividir a conta quando a energia vem da casa do vizinho ou do imóvel em reforma.</p>
+<h2>Exemplo resolvido: betoneira em vinte dias de alvenaria</h2>
+<p>Uma betoneira de 1.500 watts, trabalhando seis horas por dia durante vinte dias, com fator de carga médio de setenta por cento e tarifa efetiva de noventa centavos por quilowatt-hora. A potência média real é setenta por cento de 1.500, ou seja, 1.050 watts, um quilowatt e cinquenta. Em seis horas, o consumo do dia é 1,05 vezes 6, ou seja, 6,30 quilowatts-hora. Em vinte dias, são 126 quilowatts-hora. A noventa centavos, o custo do dia é de 5 reais e 67 centavos, o custo por hora de uso é de cerca de 95 centavos e o custo do período inteiro é de 113 reais e 40 centavos. É o preço da energia de um mês de betoneira: relevante no orçamento, mas bem menor que o material que ela mistura, o que ajuda a decidir onde vale economizar esforço.</p>
+<p>Variando o exemplo: se a mesma betoneira trabalhasse oito horas por dia em concretagem intensa, o consumo subiria para 8,40 quilowatts-hora por dia e o período de vinte dias custaria cerca de 151 reais. Se o fator de carga fosse de cem por cento, como se o motor trabalhasse sempre no máximo, o custo do período iria a 162 reais, mostrando quanto a premissa de carga pesa na conta. Se a tarifa efetiva fosse de um real e dez centavos, em bandeira mais cara, os mesmos 126 quilowatts-hora custariam 138 reais e 60 centavos. E se fossem duas betoneiras iguais no mesmo ritmo, tudo dobraria: 252 quilowatts-hora e 226 reais e 80 centavos no período.</p>
+<h2>Tabela de referência por equipamento</h2>
+<p>Valores com tarifa de noventa centavos por quilowatt-hora, arredondados. Confira o seu equipamento na calculadora, porque potência da placa, horas e fator de carga mudam o resultado.</p>
+<div class="tabela-rolavel"><p class="arraste">Arraste a tabela para o lado →</p><table>
+<thead><tr><th>Equipamento e ritmo</th><th>Consumo por dia</th><th>Consumo no período</th><th>Custo no período</th></tr></thead>
+<tbody>
+<tr><td>Furadeira de 650 W, 3 h por dia, 10 dias, carga de 60%</td><td>1,17 kWh</td><td>11,70 kWh</td><td>R$ 10,53</td></tr>
+<tr><td>Serra circular de 1.200 W, 4 h por dia, 15 dias, carga de 60%</td><td>2,88 kWh</td><td>43,20 kWh</td><td>R$ 38,88</td></tr>
+<tr><td>Betoneira de 1.500 W, 6 h por dia, 20 dias, carga de 70%</td><td>6,30 kWh</td><td>126,00 kWh</td><td>R$ 113,40</td></tr>
+<tr><td>Compressor de 2.200 W, 6 h por dia, 20 dias, carga de 70%</td><td>9,24 kWh</td><td>184,80 kWh</td><td>R$ 166,32</td></tr>
+<tr><td>Bomba de 750 W, 8 h por dia, 30 dias, carga de 90%</td><td>5,40 kWh</td><td>162,00 kWh</td><td>R$ 145,80</td></tr>
+<tr><td>Soldadora de 3.000 W, 5 h por dia, 10 dias, carga de 50%</td><td>7,50 kWh</td><td>75,00 kWh</td><td>R$ 67,50</td></tr>
+</tbody></table></div>
+<h2>Energia da obra no orçamento e na negociação</h2>
+<p>Quem orça serviço com material e mão de obra, mas esquece a energia, entrega parte do lucro sem perceber, principalmente em etapa longa com compressor, bomba ou betoneira trabalhando todo dia. Colocar a energia como item declarado do orçamento, com equipamento, horas, dias e tarifa à mostra, protege os dois lados: o cliente entende o que está pagando e o profissional não absorve sozinho uma conta que cresceu porque a etapa atrasou. Quando a energia vem da casa em reforma, a mesma conta serve para combinar um ressarcimento justo ao morador, em vez de deixar a diferença aparecer como surpresa na conta de luz dele.</p>
+<p>A estimativa também decide comparações práticas. Equipamento elétrico contra equipamento a gasolina ou diesel se compara pelo custo por hora de trabalho somado ao aluguel e à manutenção, e não pelo barulho ou pelo hábito da equipe. Gerador alugado faz sentido onde não há rede ou onde a rede não aguenta a partida dos motores, mas o custo por quilowatt-hora gerado costuma ser várias vezes o da concessionária, e a conta desta página, com a tarifa trocada pelo custo do gerador, mostra isso em números. Organizar o serviço para concentrar o uso dos equipamentos pesados em menos dias, desligar o que fica girando à toa e corrigir extensão fina que esquenta e derruba a tensão são economias que aparecem direto no consumo do período.</p>
+<h2>Erros comuns de quem estima energia de obra</h2>
+<p>O primeiro erro é declarar o expediente inteiro como horas de uso para todo equipamento, inflando ferramenta intermitente e escondendo o motor contínuo que realmente pesa. O segundo é usar a tarifa básica anunciada em vez da tarifa efetiva da conta, subestimando o custo em um terço ou mais. O terceiro é ignorar o fator de carga e tratar a potência da placa como consumo permanente, ou o contrário, chutar uma média baixa demais para motor que trabalha cheio. O quarto é esquecer o consumo fora do serviço: refletor de obra, carregador de bateria, bomba que fica ligada à noite e equipamento em espera somam quilowatts-hora que ninguém orçou. O quinto é misturar equipamentos diferentes numa conta só, com potência e horas médias inventadas, em vez de rodar item a item e somar. O sexto é confundir potência com consumo: watt é a força do equipamento, quilowatt-hora é o que a conta cobra, e entre os dois estão as horas e o fator de carga que esta página declara.</p>
+<h2>Limitações desta estimativa</h2>
+<p>Esta é uma estimativa de planejamento a partir de premissas declaradas, não uma medição do consumo real. Ela não conhece o rendimento exato de cada motor, a tensão real da instalação provisória, a corrente de partida, o estado de manutenção do equipamento nem o uso não declarado fora do horário de serviço. Equipamento com motor cansado, extensão longa e fina, tensão baixa e ferramenta trabalhando forçada consomem mais e rendem menos que a placa promete. A calculadora também não dimensiona fio, disjuntor, quadro provisório, aterramento ou gerador, e não substitui eletricista habilitado: instalação de obra tem risco próprio, com cabo no chão, umidade e gente circulando, e segurança elétrica não se resolve com estimativa de custo.</p>
+<p>Para fechar o planejamento, combine esta conta com as irmãs do Medida Obra: a de <a href="calculadora-concreto.html">concreto</a> e a de <a href="calculadora-cimento.html">cimento</a> estimam o material que a betoneira mistura, a de <a href="calculadora-btus.html">BTUs do ar-condicionado</a> dimensiona a refrigeração do cômodo pronto, a de <a href="calculadora-iluminacao.html">iluminação por ambiente</a> resolve os pontos de luz e a de <a href="calculadora-caixa-agua.html">caixa d'água</a> resolve o reservatório que a bomba abastece. Orce sempre declarando equipamento, potência, horas, dias, fator de carga e tarifa usados.</p>
+<h2>Perguntas frequentes</h2>
+<h3>Quanto consome uma betoneira por dia?</h3>
+<p>Uma betoneira de 1.500 watts, seis horas por dia e fator de carga de setenta por cento consome cerca de 6,30 quilowatts-hora por dia. A noventa centavos por quilowatt-hora, são aproximadamente 5 reais e 67 centavos por dia de trabalho.</p>
+<h3>Como descubro a tarifa certa para colocar na conta?</h3>
+<p>Divida o total a pagar da sua conta de luz, sem multas e parcelamentos, pelos quilowatts-hora consumidos no mês. Esse valor efetivo já inclui impostos e bandeira e é o que realmente sai do bolso por cada quilowatt-hora da obra.</p>
+<h3>O que é o fator de carga do equipamento?</h3>
+<p>É quanto da potência da placa o equipamento usa em média enquanto trabalha. Motor contínuo e cheio fica perto do máximo; ferramenta intermitente, como furadeira e serra, fica bem abaixo. Setenta por cento é um ponto de partida equilibrado.</p>
+<h3>Potência em cavalos vira quantos watts?</h3>
+<p>Um cavalo equivale a cerca de 736 watts de potência mecânica no eixo. O motor consome um pouco mais que isso da rede por causa das perdas, então a conversão serve como estimativa de planejamento, conferida contra a placa sempre que ela trouxer os watts.</p>
+<h3>Vale a pena alugar gerador para a obra?</h3>
+<p>Gerador resolve onde não há rede ou onde a rede não aguenta os motores, mas o quilowatt-hora gerado costuma custar várias vezes o da concessionária. Rode esta conta com o custo do gerador no lugar da tarifa e compare o período inteiro antes de decidir.</p>
+<p>Conteúdo educativo de estimativa. Confirme potência da placa, tarifa efetiva da sua conta e segurança da instalação provisória com eletricista habilitado antes de ligar equipamento de obra.</p>
+</main>
+<footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a></div></div></footer>
+<script>
+(function(){
+function fmt(v,d){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});}
+function fmtTrim(v){return v.toLocaleString('pt-BR',{minimumFractionDigits:0,maximumFractionDigits:2});}
+function num(id){var e=document.getElementById(id);return {el:e,v:parseFloat(String(e.value).replace(',','.'))};}
+var IDS=['co-r-custo-periodo','co-r-equipamento','co-r-potencia','co-r-uso','co-r-fator','co-r-kwh-dia','co-r-kwh-periodo','co-r-custo-dia','co-r-custo-hora','co-r-tarifa'];
+function limpar(msg){IDS.forEach(function(id){document.getElementById(id).textContent='—';});document.getElementById('co-erro').textContent=msg;document.getElementById('co-nota').textContent='Corrija o campo destacado para voltar a ver o consumo e o custo do equipamento.';}
+var NOMES={betoneira:'Betoneira',serra:'Serra circular',furadeira:'Furadeira',martelete:'Martelete',compressor:'Compressor de ar',bomba:'Bomba de água',lixadeira:'Lixadeira',soldadora:'Soldadora inversora'};
+function calcular(){
+ var qtdC=num('co-quantidade'),potC=num('co-potencia'),horasC=num('co-horas'),diasC=num('co-dias'),fatorC=num('co-fator'),tarifaC=num('co-tarifa');
+ var campos=[qtdC,potC,horasC,diasC,fatorC,tarifaC];
+ campos.forEach(function(c){c.el.removeAttribute('aria-invalid');});
+ for(var i=0;i<campos.length;i++){
+  if(isNaN(campos[i].v)){campos[i].el.setAttribute('aria-invalid','true');limpar('Preencha quantidade, potência, horas, dias, fator de carga e tarifa com números para calcular.');return;}
+  if(campos[i].v<0){campos[i].el.setAttribute('aria-invalid','true');limpar('Quantidade, potência, horas, dias, fator de carga e tarifa não podem ser negativos.');return;}
+ }
+ var qtd=Math.min(qtdC.v,100),pot=Math.min(potC.v,100000),horas=Math.min(horasC.v,24),dias=Math.min(diasC.v,3650),fator=Math.min(fatorC.v,100),tarifa=Math.min(tarifaC.v,100);
+ var zeros=[[qtdC,qtd,'Informe pelo menos um equipamento trabalhando.'],[potC,pot,'A potência do equipamento precisa ser maior que zero, em watts.'],[horasC,horas,'As horas de uso por dia precisam ser maiores que zero.'],[diasC,dias,'Informe pelo menos um dia de uso no período.'],[fatorC,fator,'O fator de carga precisa ser maior que zero.']];
+ for(var j=0;j<zeros.length;j++){if(zeros[j][1]===0){zeros[j][0].el.setAttribute('aria-invalid','true');limpar(zeros[j][2]);return;}}
+ var eq=document.getElementById('co-equipamento').value.split('|')[0];
+ var potTotalKw=qtd*pot/1000;
+ var kwhDia=potTotalKw*horas*fator/100;
+ var kwhPeriodo=kwhDia*dias;
+ document.getElementById('co-erro').textContent='';
+ document.getElementById('co-r-custo-periodo').textContent='R$ '+fmt(kwhPeriodo*tarifa,2);
+ document.getElementById('co-r-equipamento').textContent=NOMES[eq]+' · '+fmtTrim(qtd)+(qtd!==1?' equipamentos':' equipamento');
+ document.getElementById('co-r-potencia').textContent=fmt(pot,0)+' W cada · '+fmt(potTotalKw,2)+' kW no total';
+ document.getElementById('co-r-uso').textContent=fmtTrim(horas)+' h por dia · '+fmtTrim(dias)+(dias!==1?' dias':' dia')+' · '+fmtTrim(horas*dias)+' h no total';
+ document.getElementById('co-r-fator').textContent=fmtTrim(fator)+'% · '+fmt(pot*fator/100,0)+' W médios por equipamento';
+ document.getElementById('co-r-kwh-dia').textContent=fmt(kwhDia,2)+' kWh por dia';
+ document.getElementById('co-r-kwh-periodo').textContent=fmt(kwhPeriodo,2)+' kWh';
+ document.getElementById('co-r-custo-dia').textContent='R$ '+fmt(kwhDia*tarifa,2)+' por dia';
+ document.getElementById('co-r-custo-hora').textContent='R$ '+fmt(potTotalKw*fator/100*tarifa,3)+' por hora';
+ document.getElementById('co-r-tarifa').textContent='R$ '+fmt(tarifa,2)+' por kWh';
+ document.getElementById('co-nota').textContent=kwhPeriodo>500?'O consumo do período passou de 500 kWh: confira horas, dias e fator de carga, e considere medir o consumo real no quadro provisório da obra.':'Confira a tarifa na sua conta de luz: o valor efetivo, com impostos e bandeira, costuma ser bem maior que a tarifa básica anunciada.';
+}
+function iniciar(){
+ ['co-quantidade','co-potencia','co-horas','co-dias','co-fator','co-tarifa'].forEach(function(id){var el=document.getElementById(id);el.addEventListener('input',calcular);el.addEventListener('change',calcular);});
+ var eq=document.getElementById('co-equipamento');
+ function sugerirPotencia(){document.getElementById('co-potencia').value=eq.value.split('|')[1];calcular();}
+ eq.addEventListener('input',sugerirPotencia);eq.addEventListener('change',sugerirPotencia);
+ calcular();
+}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',iniciar);}else{iniciar();}
+})();
+</script>
+<script>
+(function(){var botoes=document.querySelectorAll('.grupo-botao');
+function fechar(exceto){document.querySelectorAll('.grupo').forEach(function(g){var p=g.querySelector('.painel-menu'),b=g.querySelector('.grupo-botao');if(g!==exceto){p.hidden=true;b.setAttribute('aria-expanded','false');}});}
+botoes.forEach(function(b){var g=b.parentElement,p=g.querySelector('.painel-menu');function abrirMenu(){fechar(g);p.hidden=false;b.setAttribute('aria-expanded','true');}b.addEventListener('mouseenter',abrirMenu);b.addEventListener('focus',abrirMenu);g.addEventListener('mouseleave',function(){p.hidden=true;b.setAttribute('aria-expanded','false');});b.addEventListener('click',function(e){e.stopPropagation();var abrir=p.hidden;fechar(g);p.hidden=!abrir;b.setAttribute('aria-expanded',abrir?'true':'false');});});
+document.addEventListener('click',function(){fechar(null);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){fechar(null);}});
+})();
+</script>
+</body>
+</html>
