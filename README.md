@@ -1,8 +1,8 @@
 # Medida Obra
 
-Site ainda não publicado, repositório privado. Calculadoras de construção, reforma e manutenção residencial.
+Pacote de lançamento preparado em prévia; repositório ainda privado até aprovação do usuário. Calculadoras de construção, reforma e manutenção residencial.
 
-Domínio `medidaobra.com.br` registrado e pago, com expiração em 27/12/2027. DNS ainda não configurado: será apontado depois, quando o site estiver pronto para publicar. Sem GitHub Pages, sem indexação e sem AdSense nesta fase. `robots.txt` bloqueia tudo e as páginas têm `noindex`.
+Domínio `medidaobra.com.br` registrado e pago, expiração em 27/12/2027, DNS apontado para o GitHub Pages em 29/12/2026. Pacote de lançamento inclui canonical, sitemap com 51 URLs, 404, favicon, imagem social e CNAME; tornar público e ativar Pages/HTTPS somente após aprovação da prévia. Sem AdSense nesta fase.
 
 E-mail oficial ativo: `contatomedidaobra@outlook.com` (canal de contato e de privacidade/LGPD, visível e copiável no site, sem `mailto:`).
 
