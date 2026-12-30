@@ -33,10 +33,10 @@
 <div class="painel">
 <h2 style="margin-top:0">Área, espessura e traço</h2>
 <label for="rb-area">Área a rebocar (m²)</label>
-<input id="rb-area" type="number" inputmode="decimal" min="0" max="2000" step="0.1" value="40">
+<input id="rb-area" type="text" inputmode="decimal" data-max="2000" value="40">
 <div class="ajuda">Some as paredes que receberão reboco: largura vezes altura de cada uma, descontando portas e janelas grandes. Parede dos dois lados conta duas vezes.</div>
 <label for="rb-espessura">Espessura média do reboco (cm)</label>
-<input id="rb-espessura" type="number" inputmode="decimal" min="0" max="10" step="0.5" value="2">
+<input id="rb-espessura" type="text" inputmode="decimal" data-max="10" value="2">
 <div class="ajuda">Espessura média real da camada, não a do ponto mais fino. Parede irregular pede média maior; confira com taliscas e régua.</div>
 <label for="rb-traco">Traço da argamassa (cimento : cal : areia)</label>
 <select id="rb-traco">
@@ -46,22 +46,22 @@
 </select>
 <div class="ajuda">Ao trocar o traço, os consumos sugeridos de cimento, cal e areia mudam junto e o resultado recalcula na hora. Ajuste se o seu pedreiro usa outro traço.</div>
 <label for="rb-cimento-m3">Cimento por metro cúbico (kg/m³)</label>
-<input id="rb-cimento-m3" type="number" inputmode="decimal" min="0" max="800" step="10" value="180">
+<input id="rb-cimento-m3" type="text" inputmode="decimal" data-max="800" value="180">
 <div class="ajuda">Quilos de cimento para cada metro cúbico de argamassa pronta, conforme o traço escolhido.</div>
 <label for="rb-cal-m3">Cal hidratada por metro cúbico (kg/m³)</label>
-<input id="rb-cal-m3" type="number" inputmode="decimal" min="0" max="500" step="10" value="140">
+<input id="rb-cal-m3" type="text" inputmode="decimal" data-max="500" value="140">
 <div class="ajuda">Quilos de cal por metro cúbico de argamassa. No traço sem cal, este campo vai para zero.</div>
 <label for="rb-areia-m3">Areia solta por metro cúbico (m³/m³)</label>
-<input id="rb-areia-m3" type="number" inputmode="decimal" min="0" max="2" step="0.01" value="0.95">
+<input id="rb-areia-m3" type="text" inputmode="decimal" data-max="2" value="0.95">
 <div class="ajuda">Metros cúbicos de areia solta, como comprada, para cada metro cúbico de argamassa pronta.</div>
 <label for="rb-perda">Margem de perda (%)</label>
-<input id="rb-perda" type="number" inputmode="decimal" min="0" max="60" step="1" value="15">
+<input id="rb-perda" type="text" inputmode="decimal" data-max="60" value="15">
 <div class="ajuda">Cobre argamassa que cai, fica na betoneira e no carrinho, endurece e preenche irregularidade da parede. Reboco costuma pedir mais margem que piso.</div>
 <label for="rb-saco-cimento">Peso do saco de cimento (kg)</label>
-<input id="rb-saco-cimento" type="number" inputmode="decimal" min="0" max="60" step="1" value="50">
+<input id="rb-saco-cimento" type="text" inputmode="decimal" data-max="60" value="50">
 <div class="ajuda">Saco usual de cimento tem 50 quilos. Informe o peso real da embalagem escolhida.</div>
 <label for="rb-saco-cal">Peso do saco de cal (kg)</label>
-<input id="rb-saco-cal" type="number" inputmode="decimal" min="0" max="40" step="1" value="20">
+<input id="rb-saco-cal" type="text" inputmode="decimal" data-max="40" value="20">
 <div class="ajuda">Saco usual de cal hidratada tem 20 quilos. No traço sem cal, este campo não muda o resultado.</div>
 <p class="erro" id="rb-erro" aria-live="polite"></p>
 </div>
@@ -133,7 +133,7 @@
 <script>
 (function(){
 function fmt(v,d){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});}
-function num(id){var e=document.getElementById(id);return {el:e,v:parseFloat(String(e.value).replace(',','.'))};}
+function num(id){var e=document.getElementById(id);var s=String(e.value).trim();if(s.indexOf(',')>=0&&s.indexOf('.')>=0){s=s.replace(/\./g,'').replace(',','.');}else{s=s.replace(',','.');}var ok=/^-?(\d+(\.\d*)?|\.\d+)$/.test(s);return {el:e,v:ok?parseFloat(s):NaN};}
 var IDS=['rb-r-sacos-cimento','rb-r-area','rb-r-espessura','rb-r-volume','rb-r-volume-margem','rb-r-traco','rb-r-cimento-kg','rb-r-sacos-cal','rb-r-areia','rb-r-sobra'];
 function limpar(msg){IDS.forEach(function(id){document.getElementById(id).textContent='—';});document.getElementById('rb-erro').textContent=msg;document.getElementById('rb-nota').textContent='Corrija o campo indicado para ver o material para comprar.';}
 function teto(v){return Math.ceil(v-1e-9);}
@@ -150,7 +150,8 @@ function calcular(){
   if(isNaN(campos[i].v)){campos[i].el.setAttribute('aria-invalid','true');limpar('Preencha área, espessura, consumos, margem e pesos dos sacos com números para calcular.');return;}
   if(campos[i].v<0){campos[i].el.setAttribute('aria-invalid','true');limpar('Área, espessura, consumos, margem e pesos dos sacos não podem ser negativos.');return;}
  }
- var area=Math.min(areaC.v,2000),esp=Math.min(espC.v,10),cimM3=Math.min(cimC.v,800),calM3=Math.min(calC.v,500),areiaM3=Math.min(areiaC.v,2),perda=Math.min(perdaC.v,60),sacoCim=Math.min(sacoCimC.v,60),sacoCal=Math.min(sacoCalC.v,40);
+ for(var li=0;li<campos.length;li++){var lim=parseFloat(campos[li].el.getAttribute('data-max'));if(!isNaN(lim)&&campos[li].v>lim){campos[li].el.setAttribute('aria-invalid','true');var rot=document.querySelector('label[for="'+campos[li].el.id+'"]');limpar('O campo '+(rot?rot.textContent.trim():campos[li].el.id)+' aceita no máximo '+lim.toLocaleString('pt-BR')+'. Reduza o valor para calcular; nada foi limitado automaticamente.');return;}}
+ var area=areaC.v,esp=espC.v,cimM3=cimC.v,calM3=calC.v,areiaM3=areiaC.v,perda=perdaC.v,sacoCim=sacoCimC.v,sacoCal=sacoCalC.v;
  if(area===0){areaC.el.setAttribute('aria-invalid','true');limpar('A área a rebocar precisa ser maior que zero, em metros quadrados.');return;}
  if(esp===0){espC.el.setAttribute('aria-invalid','true');limpar('A espessura média precisa ser maior que zero, em centímetros.');return;}
  if(cimM3===0){cimC.el.setAttribute('aria-invalid','true');limpar('O consumo de cimento precisa ser maior que zero, em quilos por metro cúbico.');return;}

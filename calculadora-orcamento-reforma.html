@@ -42,22 +42,22 @@
 </select>
 <div class="ajuda">O tipo sugere material, mão de obra e percentual de instalações de partida. Banheiro e cozinha partem mais caros por metro quadrado porque concentram revestimento, louça, metal e hidráulica em pouca área. Ajuste os campos seguintes com a sua cotação.</div>
 <label for="or-area">Área da reforma (m²)</label>
-<input id="or-area" type="number" inputmode="decimal" min="0" max="10000" step="0.5" value="12">
+<input id="or-area" type="text" inputmode="decimal" data-max="10000" value="12">
 <div class="ajuda">Área de piso do ambiente ou da casa que será reformada. A calculadora de <a href="calculadora-area-comodos.html">área de cômodos</a> mede cada ambiente; some os cômodos para a reforma inteira.</div>
 <label for="or-material">Materiais (R$ por m²)</label>
-<input id="or-material" type="number" inputmode="decimal" min="0" max="100000" step="10" value="450">
+<input id="or-material" type="text" inputmode="decimal" data-max="100000" value="450">
 <div class="ajuda">Some a lista de materiais do ambiente e divida pela área para obter o seu valor real. A página de <a href="calculadora-materiais-ambiente.html">materiais por ambiente</a> monta a lista de piso, argamassa, tinta e rodapé para precificar item a item.</div>
 <label for="or-mao">Mão de obra (R$ por m²)</label>
-<input id="or-mao" type="number" inputmode="decimal" min="0" max="100000" step="10" value="350">
+<input id="or-mao" type="text" inputmode="decimal" data-max="100000" value="350">
 <div class="ajuda">Divida a proposta do profissional pela área para comparar propostas na mesma base. Proposta fechada sem separar material de mão de obra esconde onde está a diferença entre dois orçamentos.</div>
 <label for="or-instalacoes">Instalações e louças (% do subtotal)</label>
-<input id="or-instalacoes" type="number" inputmode="decimal" min="0" max="200" step="1" value="15">
+<input id="or-instalacoes" type="text" inputmode="decimal" data-max="200" value="15">
 <div class="ajuda">Pontos elétricos e hidráulicos, louças, metais, bancada e esquadrias que não entraram no material por metro quadrado. Área molhada pede percentual maior; quarto e sala, menor.</div>
 <label for="or-imprevistos">Reserva para imprevistos (%)</label>
-<input id="or-imprevistos" type="number" inputmode="decimal" min="0" max="100" step="1" value="10">
+<input id="or-imprevistos" type="text" inputmode="decimal" data-max="100" value="10">
 <div class="ajuda">A parede aberta sempre mostra alguma coisa: tubulação velha, contrapiso condenado, fiação fora de padrão. Dez por cento é a reserva mínima honesta; casa antiga pede quinze ou mais.</div>
 <label for="or-desconto">Desconto negociado (%)</label>
-<input id="or-desconto" type="number" inputmode="decimal" min="0" max="90" step="1" value="5">
+<input id="or-desconto" type="text" inputmode="decimal" data-max="90" value="5">
 <div class="ajuda">Desconto sobre o total bruto, negociado em material à vista ou no fechamento do serviço. Informe zero se ainda não negociou, para o orçamento não contar com desconto que não existe.</div>
 <p class="erro" id="or-erro" aria-live="polite"></p>
 </div>
@@ -127,7 +127,7 @@
 (function(){
 function fmt(v){return v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});}
 function reais(v){return 'R$ '+fmt(v);}
-function num(id){var e=document.getElementById(id);return {el:e,v:parseFloat(String(e.value).replace(',','.'))};}
+function num(id){var e=document.getElementById(id);var s=String(e.value).trim();if(s.indexOf(',')>=0&&s.indexOf('.')>=0){s=s.replace(/\./g,'').replace(',','.');}else{s=s.replace(',','.');}var ok=/^-?(\d+(\.\d*)?|\.\d+)$/.test(s);return {el:e,v:ok?parseFloat(s):NaN};}
 var IDS=['or-r-destaque','or-r-tipo','or-r-material','or-r-mao','or-r-subtotal','or-r-instalacoes','or-r-base','or-r-imprevistos','or-r-bruto','or-r-desconto','or-r-m2','or-r-faixa'];
 function limpar(msg){IDS.forEach(function(id){document.getElementById(id).textContent='—';});document.getElementById('or-erro').textContent=msg;document.getElementById('or-nota').textContent='Corrija o campo destacado para voltar a ver o orçamento por categoria.';}
 var TIPOS={quarto:['Quarto',450,350,15],sala:['Sala',500,380,12],cozinha:['Cozinha',700,450,20],banheiro:['Banheiro',900,600,25],casa:['Casa inteira',650,450,18]};
@@ -139,7 +139,8 @@ function calcular(){
   if(isNaN(campos[i].v)){campos[i].el.setAttribute('aria-invalid','true');limpar('Preencha área, material, mão de obra e percentuais com números para montar o orçamento.');return;}
   if(campos[i].v<0){campos[i].el.setAttribute('aria-invalid','true');limpar('Área, valores por metro quadrado e percentuais não podem ser negativos.');return;}
  }
- var area=Math.min(areaC.v,10000),mat=Math.min(matC.v,100000),mao=Math.min(maoC.v,100000),inst=Math.min(instC.v,200),imp=Math.min(impC.v,100),desc=Math.min(descC.v,90);
+ for(var li=0;li<campos.length;li++){var lim=parseFloat(campos[li].el.getAttribute('data-max'));if(!isNaN(lim)&&campos[li].v>lim){campos[li].el.setAttribute('aria-invalid','true');var rot=document.querySelector('label[for="'+campos[li].el.id+'"]');limpar('O campo '+(rot?rot.textContent.trim():campos[li].el.id)+' aceita no máximo '+lim.toLocaleString('pt-BR')+'. Reduza o valor para calcular; nada foi limitado automaticamente.');return;}}
+ var area=areaC.v,mat=matC.v,mao=maoC.v,inst=instC.v,imp=impC.v,desc=descC.v;
  var zeros=[[areaC,area,'A área da reforma precisa ser maior que zero, em metros quadrados.'],[matC,mat,'O custo de materiais por metro quadrado precisa ser maior que zero.'],[maoC,mao,'O custo de mão de obra por metro quadrado precisa ser maior que zero.']];
  for(var j=0;j<zeros.length;j++){if(zeros[j][1]===0){zeros[j][0].el.setAttribute('aria-invalid','true');limpar(zeros[j][2]);return;}}
  var materiais=area*mat,maoObra=area*mao,subtotal=materiais+maoObra;

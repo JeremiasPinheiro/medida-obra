@@ -25,7 +25,7 @@
 <header><div class="topo"><a class="marca" href="/">Medida Obra<span class="slogan">Meça, calcule e compre na medida.</span></a><nav aria-label="Navegação principal"><a href="/" class="">Início</a><div class="grupo categoria-ativa"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Alvenaria e concreto ▾</button><div class="painel-menu" hidden><a href="calculadora-tijolos.html">Calculadora de tijolos e blocos</a><a href="calculadora-muro.html" class="ativo" aria-current="page">Calculadora de materiais para muro</a><a href="calculadora-cimento.html">Calculadora de cimento</a><a href="calculadora-concreto.html">Calculadora de concreto</a><a href="calculadora-areia-brita.html">Calculadora de areia e brita</a><a href="calculadora-contrapiso.html">Calculadora de contrapiso</a></div></div><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Pintura e acabamento ▾</button><div class="painel-menu" hidden><a href="calculadora-tinta.html">Calculadora de tinta</a><a href="calculadora-massa-corrida.html">Calculadora de massa corrida</a><a href="calculadora-selador.html">Calculadora de selador</a><a href="calculadora-reboco.html">Calculadora de reboco</a><a href="calculadora-chapisco.html">Calculadora de chapisco</a><a href="calculadora-rodape.html">Calculadora de rodapé</a></div></div><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Pisos e revestimentos ▾</button><div class="painel-menu" hidden><a href="calculadora-piso.html">Calculadora de pisos e porcelanatos</a><a href="calculadora-caixas-revestimento.html">Calculadora de caixas de revestimento</a><a href="calculadora-argamassa.html">Calculadora de argamassa</a><a href="calculadora-rejunte.html">Calculadora de rejunte</a><a href="calculadora-papel-parede.html">Calculadora de papel de parede</a></div></div><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Telhados e coberturas ▾</button><div class="painel-menu" hidden><a href="calculadora-telhas.html">Calculadora de telhas</a><a href="calculadora-area-telhado.html">Calculadora de área de telhado</a><a href="calculadora-forro-pvc.html">Calculadora de forro de PVC</a><a href="calculadora-drywall.html">Calculadora de drywall</a></div></div><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Instalações residenciais ▾</button><div class="painel-menu" hidden><a href="calculadora-caixa-agua.html">Calculadora de caixa d'água</a><a href="calculadora-iluminacao.html">Calculadora de iluminação</a><a href="calculadora-btus.html">Calculadora de BTUs</a><a href="calculadora-consumo-obra.html">Calculadora de consumo energético da obra</a></div></div><div class="grupo"><button type="button" class="grupo-botao" aria-expanded="false" aria-haspopup="true">Planejamento de reforma ▾</button><div class="painel-menu" hidden><a href="calculadora-area-comodos.html">Calculadora de área de cômodos</a><a href="calculadora-materiais-ambiente.html">Minha Obra: materiais por ambiente</a><a href="calculadora-orcamento-reforma.html">Planejador de orçamento de reforma</a><a href="calculadora-desperdicio.html">Comparador de desperdício</a><a href="calculadora-etapas-reforma.html">Planejador de etapas da obra</a></div></div><a href="artigos.html">Artigos</a></nav></div></header>
 <main>
 <h1>Calculadora de materiais para muro completo</h1>
-<p class="meta">Equipe Medida Obra · Atualizado em 28 de dezembro de 2026</p>
+<p class="meta">Equipe Medida Obra · Atualizado em 30 de dezembro de 2026</p>
 <div class="escopo"><strong>Escopo desta calculadora:</strong> fechamento de terreno, do pano ao travamento. Ela monta a lista de compra do muro inteiro: blocos, pilaretes, cinta superior opcional, argamassa, concreto, cimento, areia e brita, já descontando o portão. Fundação, aço, reboco e o próprio portão ficam fora, com aviso abaixo. Se o serviço é só uma parede de cômodo, use a <a href="calculadora-tijolos.html">calculadora de tijolos por metro quadrado</a>; para converter um volume de concreto ou argamassa só em sacos, use a <a href="calculadora-cimento.html">calculadora de cimento</a>.</div>
 <p>Fechar o terreno parece serviço simples, mas a lista de compra costuma nascer no chute: tantos blocos, alguns sacos de cimento, uma viagem de areia. Quando a conta erra para menos, a obra para no meio, o pedreiro espera entrega e o complemento sai mais caro. Quando erra para mais, sobra bloco quebrando no quintal, cimento endurecendo no saco e areia espalhada pela chuva. O problema é que muro não é só pano de alvenaria: tem vão de portão, pilarete de travamento a cada trecho, cinta no topo, argamassa entre os blocos e concreto dentro dos pilaretes. Quem calcula só o bloco descobre o resto no meio da obra.</p>
 <p>Esta página estima essa lista completa a partir do comprimento do fechamento, da altura, do bloco escolhido, da largura e da altura do portão, de outras aberturas, do espaçamento previsto entre pilaretes, da inclusão ou não da cinta superior e da margem de perda. O resultado vem em tabela de materiais, pronta para pedir orçamento em duas ou três lojas na mesma base e comparar preço, frete e prazo sem depender da estimativa de balcão de cada vendedor. Todas as premissas estão declaradas, porque número de compra sem premissa não dá para conferir.</p>
@@ -35,10 +35,10 @@
 <div class="painel">
 <h2 style="margin-top:0">Fechamento e portão</h2>
 <label for="m-comprimento">Comprimento total do muro (metros)</label>
-<input id="m-comprimento" type="number" inputmode="decimal" min="0" max="200" step="0.01" value="10">
+<input id="m-comprimento" type="text" inputmode="decimal" data-max="200" value="10">
 <div class="ajuda">Perímetro que será fechado, incluindo o trecho do portão.</div>
 <label for="m-altura">Altura do muro (metros)</label>
-<input id="m-altura" type="number" inputmode="decimal" min="0" max="10" step="0.01" value="2.2">
+<input id="m-altura" type="text" inputmode="decimal" data-max="10" value="2.2">
 <div class="ajuda">Da base da alvenaria ao topo, sem a fundação enterrada.</div>
 <label for="m-tipo">Bloco ou tijolo do pano</label>
 <select id="m-tipo">
@@ -49,17 +49,17 @@
 </select>
 <div class="ajuda">Rendimento com junta aproximada de 1 cm.</div>
 <label for="m-portao-largura">Largura do portão (metros)</label>
-<input id="m-portao-largura" type="number" inputmode="decimal" min="0" max="30" step="0.01" value="1.5">
+<input id="m-portao-largura" type="text" inputmode="decimal" data-max="30" value="1.5">
 <div class="ajuda">Vão livre do portão principal. Sem portão, digite 0.</div>
 <label for="m-portao-altura">Altura do portão (metros)</label>
-<input id="m-portao-altura" type="number" inputmode="decimal" min="0" max="10" step="0.01" value="2">
+<input id="m-portao-altura" type="text" inputmode="decimal" data-max="10" value="2">
 <div class="ajuda">Altura do vão sem alvenaria.</div>
 <label for="m-outras-aberturas">Outras aberturas somadas (m²)</label>
-<input id="m-outras-aberturas" type="number" inputmode="decimal" min="0" max="2000" step="0.01" value="0">
+<input id="m-outras-aberturas" type="text" inputmode="decimal" data-max="2000" value="0">
 <div class="ajuda">Grade, portão de pedestre ou vão extra, em largura × altura.</div>
 <h2>Travamento e perda</h2>
 <label for="m-espacamento">Espaçamento entre pilaretes (metros)</label>
-<input id="m-espacamento" type="number" inputmode="decimal" min="0.5" max="20" step="0.1" value="3">
+<input id="m-espacamento" type="text" inputmode="decimal" data-max="20" value="3">
 <div class="ajuda">Distância prevista pelo responsável. Só estima a quantidade.</div>
 <label for="m-cinta">Incluir cinta superior de concreto?</label>
 <select id="m-cinta">
@@ -68,7 +68,7 @@
 </select>
 <div class="ajuda">A cinta entra no concreto, cimento, areia e brita.</div>
 <label for="m-perda">Margem de perda (%)</label>
-<input id="m-perda" type="number" inputmode="decimal" min="0" max="50" step="1" value="10">
+<input id="m-perda" type="text" inputmode="decimal" data-max="50" value="10">
 <div class="ajuda">Quebra, corte e ajuste em todos os materiais.</div>
 <p class="erro" id="m-erro" aria-live="polite"></p>
 </div>
@@ -144,7 +144,7 @@
 <footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a></div></div></footer>
 <script>
 (function(){
-function num(id){var el=document.getElementById(id);return el?parseFloat(String(el.value).replace(',','.')):NaN;}
+function num(id){var el=document.getElementById(id);if(!el)return NaN;var s=String(el.value).trim();if(s.indexOf(',')>=0&&s.indexOf('.')>=0){s=s.replace(/\./g,'').replace(',','.');}else{s=s.replace(',','.');}return /^-?(\d+(\.\d*)?|\.\d+)$/.test(s)?parseFloat(s):NaN;}
 function fmt(v,d){return v.toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});}
 function calcular(){
  var comp=num('m-comprimento'),alt=num('m-altura'),pLarg=num('m-portao-largura'),pAlt=num('m-portao-altura'),outras=num('m-outras-aberturas'),esp=num('m-espacamento'),perda=num('m-perda');
@@ -157,9 +157,9 @@ function calcular(){
  ['m-comprimento','m-altura','m-portao-largura','m-portao-altura','m-outras-aberturas','m-espacamento','m-perda'].forEach(function(id){document.getElementById(id).removeAttribute('aria-invalid');});var valores=[comp,alt,pLarg,pAlt,outras,esp,perda],campos=['m-comprimento','m-altura','m-portao-largura','m-portao-altura','m-outras-aberturas','m-espacamento','m-perda'];for(var i=0;i<valores.length;i++){if(isNaN(valores[i])){document.getElementById(campos[i]).setAttribute('aria-invalid','true');limpar('Preencha todos os campos com números.');return;}}
  if(comp<=0||alt<=0){document.getElementById(comp<=0?'m-comprimento':'m-altura').setAttribute('aria-invalid','true');limpar('Comprimento e altura do muro precisam ser maiores que zero.');return;}
  if(pLarg<0||pAlt<0||outras<0||perda<0){document.getElementById(pLarg<0?'m-portao-largura':pAlt<0?'m-portao-altura':outras<0?'m-outras-aberturas':'m-perda').setAttribute('aria-invalid','true');limpar('Portão, aberturas e perda não podem ser negativos.');return;}
- if(esp<=0){document.getElementById('m-espacamento').setAttribute('aria-invalid','true');limpar('O espaçamento entre pilaretes precisa ser maior que zero.');return;}
+ if(esp<0.5){document.getElementById('m-espacamento').setAttribute('aria-invalid','true');limpar('O espaçamento entre pilaretes precisa ser de pelo menos 0,50 m.');return;}
+ var _ids=['m-comprimento', 'm-altura', 'm-portao-largura', 'm-portao-altura', 'm-outras-aberturas', 'm-espacamento', 'm-perda'],_vals=[comp,alt,pLarg,pAlt,outras,esp,perda],_lims=[200, 10, 30, 10, 2000, 20, 50];for(var li=0;li<_ids.length;li++){if(_vals[li]>_lims[li]){document.getElementById(_ids[li]).setAttribute('aria-invalid','true');var rot=document.querySelector('label[for="'+_ids[li]+'"]');limpar('O campo '+(rot?rot.textContent.trim():_ids[li])+' aceita no máximo '+_lims[li].toLocaleString('pt-BR')+'. Reduza o valor para calcular; nada foi limitado automaticamente.');return;}}
  if(pAlt>alt){document.getElementById('m-portao-altura').setAttribute('aria-invalid','true');limpar('A altura do portão não pode passar da altura do muro.');return;}
- comp=Math.min(comp,200);alt=Math.min(alt,10);pLarg=Math.min(pLarg,30);pAlt=Math.min(pAlt,10);outras=Math.min(outras,2000);esp=Math.max(0.5,Math.min(esp,20));perda=Math.min(perda,50);
  var bruta=comp*alt,portao=pLarg*pAlt,liquida=bruta-portao-outras;
  if(liquida<=0){['m-portao-largura','m-portao-altura','m-outras-aberturas'].forEach(function(id){document.getElementById(id).setAttribute('aria-invalid','true');});limpar('Portão e aberturas somam área igual ou maior que a do muro.');return;}
  var fator=1+perda/100;
