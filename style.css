@@ -27,3 +27,12 @@ nav{align-items:center}.grupo{position:relative}.grupo-botao{background:transpar
 @media(max-width:900px){.painel-menu{position:static;min-width:0;box-shadow:none;margin:6px 0}.grupo{flex:1 1 46%}.grupo-botao{width:100%;justify-content:space-between}}
 .escopo{background:var(--verde-claro);border:1px solid #86efac;border-radius:12px;padding:16px;margin:18px 0}.painel h2{font-size:20px}.resultado table.materiais{min-width:0}.resultado table.materiais td:last-child{text-align:right;white-space:nowrap}.resultado table.materiais th:last-child{text-align:right}
 .email-contato{font-weight:700;color:var(--verde);overflow-wrap:anywhere;user-select:all}
+.mo-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:80;max-width:760px;margin:auto;background:#fff;color:var(--texto);border:2px solid var(--verde2);border-radius:16px;box-shadow:0 16px 40px rgba(20,83,45,.28);padding:18px 20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.mo-banner p{flex:1 1 320px;margin:0;font-size:15px}
+.mo-banner a{color:var(--verde);font-weight:700}
+.mo-banner-botoes{display:flex;gap:10px;flex:1 1 240px}
+.mo-banner-botoes button{flex:1;min-height:48px;padding:12px 18px;border-radius:10px;border:2px solid var(--verde2);background:var(--verde2);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.mo-banner-botoes button:hover{background:var(--verde)}
+.mo-banner-botoes button:focus-visible,.mo-preferencias:focus-visible{outline:3px solid #86efac;outline-offset:2px}
+.mo-preferencias{background:none;border:0;color:#fff;font:inherit;text-decoration:underline;cursor:pointer;padding:6px 2px;min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:760px){.mo-banner{left:8px;right:8px;bottom:8px}.mo-banner-botoes button{flex:1 1 100%}}

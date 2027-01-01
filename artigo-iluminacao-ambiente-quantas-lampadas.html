@@ -104,7 +104,7 @@
 <h3>Posso trocar só a lâmpada sem mexer na instalação?</h3>
 <p>Trocar lâmpada por outra de mesmo soquete e dentro da potência máxima da luminária é manutenção simples, com a energia desligada. Criar ponto novo, mudar interruptor ou instalar dimmer pede eletricista.</p>
 </main>
-<footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a></div></div></footer>
+<footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a> · <button type="button" class="mo-preferencias" data-mo-preferencias>Preferências de cookies</button></div></div></footer>
 <script>
 (function(){var botoes=document.querySelectorAll('.grupo-botao');
 function fechar(exceto){document.querySelectorAll('.grupo').forEach(function(g){var p=g.querySelector('.painel-menu'),b=g.querySelector('.grupo-botao');if(g!==exceto){p.hidden=true;b.setAttribute('aria-expanded','false');}});}
@@ -113,5 +113,6 @@ document.addEventListener('click',function(){fechar(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){fechar(null);}});
 })();
 </script>
+<script src="consentimento.js" defer></script>
 </body>
 </html>

@@ -141,7 +141,7 @@
 <h2>Continue planejando</h2>
 <p>Para parede de cômodo, use a <a href="calculadora-tijolos.html">calculadora de tijolos por metro quadrado</a>. Volte para a <a href="/">página inicial do Medida Obra</a>, leia <a href="sobre.html">como o site é feito</a> e confira os <a href="termos.html">termos de uso</a> das estimativas.</p>
 </main>
-<footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a></div></div></footer>
+<footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a> · <button type="button" class="mo-preferencias" data-mo-preferencias>Preferências de cookies</button></div></div></footer>
 <script>
 (function(){
 function num(id){var el=document.getElementById(id);if(!el)return NaN;var s=String(el.value).trim();if(s.indexOf(',')>=0&&s.indexOf('.')>=0){s=s.replace(/\./g,'').replace(',','.');}else{s=s.replace(',','.');}return /^-?(\d+(\.\d*)?|\.\d+)$/.test(s)?parseFloat(s):NaN;}
@@ -199,5 +199,6 @@ document.addEventListener('click',function(){fechar(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){fechar(null);}});
 })();
 </script>
+<script src="consentimento.js" defer></script>
 </body>
 </html>

@@ -45,7 +45,7 @@
 <h2>Limites dos artigos e privacidade da leitura</h2>
 <p>Nenhum artigo do Medida Obra dimensiona fundação, viga, pilar, laje, telhado ou instalação elétrica, e nenhum guia substitui projeto arquitetônico, projeto estrutural, vistoria ou orientação de engenheiro, arquiteto ou outro profissional habilitado. Quantidade de material não diz se uma parede pode ser removida, se um ponto hidráulico pode mudar de lugar ou se uma trinca é apenas superficial. Quando o serviço envolve segurança da edificação ou das pessoas, o artigo ajuda a planejar compra e ordem de execução, mas a decisão técnica continua sendo do profissional responsável, com as normas e o código de obras do seu município.</p>
 <p>Também não tratamos preço como dado do site. Valor de material varia por cidade, loja, época e negociação, então os guias trabalham com quantidades e, quando mostram um exemplo de orçamento, declaram as premissas em vez de apresentar preço inventado como referência de mercado. Você informa os preços que cotou nas calculadoras de orçamento e compara lojas na mesma base de quantidade. Essa separação mantém o conteúdo válido por mais tempo e evita que um número velho induza uma compra errada.</p>
-<p>Quanto à privacidade, esta página e os artigos seguem a Lei Geral de Proteção de Dados: a leitura não exige conta, cadastro nem formulário, e nenhuma medida ou dado do leitor é enviado ou gravado pelo site. O Medida Obra, publicado em medidaobra.com.br, poderá exibir publicidade, como a do Google AdSense, e medir audiência para melhorar o conteúdo. Cookies não essenciais só serão ativados com banner de consentimento prévio, com aceitar e recusar em igualdade, e com a política de privacidade atualizada antes da ativação, nomeando fornecedores e finalidades, conforme o compromisso registrado na <a href="privacidade.html">Política de Privacidade</a>.</p>
+<p>Quanto à privacidade, esta página e os artigos seguem a Lei Geral de Proteção de Dados: a leitura não exige conta, cadastro nem formulário, e nenhuma medida ou dado do leitor é enviado ou gravado pelo site. O Medida Obra, publicado em medidaobra.com.br, poderá exibir publicidade, como a do Google AdSense, e medir audiência para melhorar o conteúdo. Cookies não essenciais só serão ativados após o seu aceite no banner de consentimento já disponível no site, com aceitar e recusar em igualdade, e com a política de privacidade atualizada antes da ativação, nomeando fornecedores e finalidades, conforme o compromisso registrado na <a href="privacidade.html">Política de Privacidade</a>.</p>
 <h2>Perguntas frequentes sobre os artigos</h2>
 <h3>Preciso ler o artigo inteiro antes de usar a calculadora?</h3>
 <p>Não. Se você já sabe medir e conhece as premissas, pode ir direto à calculadora. O artigo é mais útil quando a dúvida é de método: qual margem usar, o que descontar, em que ordem comprar ou por que o resultado parece alto ou baixo. Ler o resumo e o exemplo resolvido costuma bastar para usar a ferramenta com segurança.</p>
@@ -56,7 +56,7 @@
 <h3>Posso confiar nas quantidades para fechar a compra?</h3>
 <p>Use as quantidades como estimativa de planejamento e confira as premissas com a embalagem e com a peça da loja antes de fechar. Rendimento, tamanho de caixa e consumo variam por fabricante e por condição da superfície. Para material de acabamento, confirme também lote e tonalidade, e guarde uma sobra pequena identificada para reparos futuros.</p>
 </main>
-<footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a></div></div></footer>
+<footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a> · <button type="button" class="mo-preferencias" data-mo-preferencias>Preferências de cookies</button></div></div></footer>
 <script>
 (function(){var botoes=document.querySelectorAll('.grupo-botao');
 function fechar(exceto){document.querySelectorAll('.grupo').forEach(function(g){var p=g.querySelector('.painel-menu'),b=g.querySelector('.grupo-botao');if(g!==exceto){p.hidden=true;b.setAttribute('aria-expanded','false');}});}
@@ -65,5 +65,6 @@ document.addEventListener('click',function(){fechar(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){fechar(null);}});
 })();
 </script>
+<script src="consentimento.js" defer></script>
 </body>
 </html>

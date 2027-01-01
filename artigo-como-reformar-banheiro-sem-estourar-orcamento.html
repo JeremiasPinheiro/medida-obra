@@ -106,7 +106,7 @@
 <h3>Qual reserva de imprevistos devo guardar?</h3>
 <p>Depende da idade do imóvel e do escopo. Banheiro antigo com troca de tubulação pede reserva maior que reforma leve sem abrir parede. Mantenha a reserva separada da margem de material e só gaste depois que as etapas ocultas estiverem aprovadas.</p>
 </main>
-<footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a></div></div></footer>
+<footer><div class="rodape"><div><strong>Medida Obra</strong><br>Meça, calcule e compre na medida. Estimativas para planejar materiais de construção e reforma residencial.</div><div><a href="sobre.html">Quem Somos</a> · <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="contato.html">Contato</a> · <button type="button" class="mo-preferencias" data-mo-preferencias>Preferências de cookies</button></div></div></footer>
 <script>
 (function(){var botoes=document.querySelectorAll('.grupo-botao');
 function fechar(exceto){document.querySelectorAll('.grupo').forEach(function(g){var p=g.querySelector('.painel-menu'),b=g.querySelector('.grupo-botao');if(g!==exceto){p.hidden=true;b.setAttribute('aria-expanded','false');}});}
@@ -115,5 +115,6 @@ document.addEventListener('click',function(){fechar(null);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){fechar(null);}});
 })();
 </script>
+<script src="consentimento.js" defer></script>
 </body>
 </html>
